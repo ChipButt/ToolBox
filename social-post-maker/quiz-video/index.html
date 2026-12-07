@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V7 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V8 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V7</small></h1><div class="layout"><div>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V8</small></h1><div class="layout"><div>
 <section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Style<select id="style"><option value="gold">Chip In · Navy &amp; gold</option><option value="detective">Graphite &amp; gold</option><option value="chalk">Deep teal &amp; gold</option><option value="christmas">Festive green &amp; gold</option><option value="pop">Royal blue &amp; gold</option></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
@@ -71,23 +71,70 @@ const SAFE={x:(W-816)/2,w:816,cx:W/2};
 function box(x,y,w,h,r,fill,stroke){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=3;ctx.stroke()}}
 function wrapped(text,initial,width,height,maxLines,weight=800){let lines=[],size=initial;const words=String(text||'').trim().split(/\s+/).filter(Boolean);for(;size>=18;size-=2){ctx.font=weight+' '+size+'px system-ui,sans-serif';lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.18<=height&&lines.every(l=>ctx.measureText(l).width<=width))break}return {lines,size:Math.max(18,size)}}
 function textBlock(text,y,size,color,maxLines=5,width=SAFE.w-88,height=450,weight=800){const a=wrapped(text,size,width,height,maxLines,weight);ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((l,i)=>ctx.fillText(l,SAFE.cx,y+(i-(a.lines.length-1)/2)*a.size*1.18,width))}
-// Keep every revealed answer visible without exposing any future answer.
-function previousAnswers(e){const count=e.type==='outro'?rows.length:Number.isInteger(e.i)?e.i:0;return rows.slice(0,count)}
-function answerHistory(e,accent){
- const shown=previousAnswers(e);if(!shown.length)return;
- const cols=rows.length>10?3:2,slots=Math.ceil(Math.max(1,rows.length)/cols),gap=9,top=1286,available=324,w=(SAFE.w-gap*(cols-1))/cols,h=Math.min(97,(available-gap*(slots-1))/slots);
+// Fixed numbered board, visible from question one, with a one-second card transfer.
+const TRANSFER_SECONDS=1;
+const REVEAL_RECT={x:SAFE.x,y:978,w:SAFE.w,h:231};
+const mix=(a,b,t)=>a+(b-a)*t;
+function answerSlot(i,total=rows.length){
+ const cols=total===1?1:total>10?3:2,slots=Math.ceil(Math.max(1,total)/cols),gap=9,top=1286,available=324,w=(SAFE.w-gap*(cols-1))/cols,h=Math.min(97,(available-gap*(slots-1))/slots);
+ const row=Math.floor(i/cols),col=i%cols,inRow=Math.min(cols,total-row*cols),left=SAFE.cx-(inRow*w+(inRow-1)*gap)/2;
+ return {x:left+col*(w+gap)+7,y:top+row*(h+gap),w:w-14,h};
+}
+function transferProgress(e,time){
+ if(e.type!=='answer')return 0;
+ return Math.min(1,Math.max(0,(time-(e.end-TRANSFER_SECONDS))/TRANSFER_SECONDS));
+}
+function answerBoardState(e,time,i){
+ if(e.type==='outro')return 'filled';
+ if(!Number.isInteger(e.i)||i>e.i)return 'empty';
+ if(i<e.i)return 'filled';
+ if(e.type==='answer'&&transferProgress(e,time)>=1)return 'filled';
+ return 'empty';
+}
+function fittedAnswer(text,size,width,height){
+ const words=String(text||'').trim().split(/\s+/).filter(Boolean);let lines=[];
+ for(size=Math.floor(size);size>=9;size--){
+  ctx.font='800 '+size+'px system-ui';lines=[];let line='';
+  for(const word of words){let next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}
+  if(line)lines.push(line);
+  if(lines.length*size*1.14<=height&&lines.every(l=>ctx.measureText(l).width<=width))return {lines,size};
+ }
+ return {lines,size:9};
+}
+function drawNumber(i,r,accent,alpha=1,filled=false){
+ const radius=Math.min(17,r.h*.25),cx=r.x+radius+9,cy=r.y+r.h/2;
+ ctx.save();ctx.globalAlpha*=alpha;ctx.fillStyle=filled?'#102034':accent;ctx.beginPath();ctx.arc(cx,cy,radius,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle=filled?accent:'#102034';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='800 '+Math.min(20,radius*1.25)+'px system-ui';ctx.fillText(String(i+1),cx,cy);ctx.restore();
+}
+function drawAnswerText(text,r,p){
+ const radius=Math.min(17,r.h*.25),left=r.x+mix(44,2*radius+18,p),right=r.x+r.w-mix(44,10,p),top=r.y+mix(64,5,p),bottom=r.y+r.h-mix(16,5,p),width=Math.max(1,right-left),height=Math.max(1,bottom-top);
+ const a=fittedAnswer(text,mix(72,Math.min(37,r.h*.58),p),width,height);
+ ctx.save();ctx.beginPath();ctx.rect(left,top,width,height);ctx.clip();ctx.font='800 '+a.size+'px system-ui';ctx.fillStyle='#0b2542';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((l,j)=>ctx.fillText(l,(left+right)/2,(top+bottom)/2+(j-(a.lines.length-1)/2)*a.size*1.14,width));ctx.restore();
+}
+function filledAnswer(i,r,accent){box(r.x,r.y,r.w,r.h,Math.min(13,r.h*.22),accent);drawAnswerText(rows[i].answer,r,1);drawNumber(i,r,accent,1,true)}
+function answerHistory(e,accent,time){
+ if(!rows.length)return;
  box(SAFE.x,1233,SAFE.w,390,25,'#08192ce6','#ffffff30');
- textBlock('ANSWERS SO FAR',1258,28,accent,1,SAFE.w-40,36,800);
- shown.forEach((r,i)=>{
-  const x=SAFE.x+(i%cols)*(w+gap),y=top+Math.floor(i/cols)*(h+gap);
-  box(x+7,y,w-14,h,13,'#ffffff17','#ffffff28');
-  const badgeR=Math.min(17,h*.25),cx=x+7+badgeR+8,cy=y+h/2;
-  ctx.fillStyle=accent;ctx.beginPath();ctx.arc(cx,cy,badgeR,0,Math.PI*2);ctx.fill();
-  ctx.fillStyle='#102034';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='800 '+Math.min(20,badgeR*1.25)+'px system-ui';ctx.fillText(String(i+1),cx,cy);
-  const left=cx+badgeR+9,width=x+w-20-left;
-  const a=wrapped(r.answer,Math.min(37,h*.58),width,h-8,Math.max(2,Math.floor(h/18)),750);
-  ctx.save();ctx.beginPath();ctx.rect(left,y+3,width,h-6);ctx.clip();ctx.fillStyle='#ffffff';ctx.font='750 '+a.size+'px system-ui';ctx.textAlign='left';ctx.textBaseline='middle';a.lines.forEach((l,j)=>ctx.fillText(l,left,cy+(j-(a.lines.length-1)/2)*a.size*1.13,width));ctx.restore();
- });
+ textBlock('ANSWERS',1258,28,accent,1,SAFE.w-40,36,800);
+ for(let i=0;i<rows.length;i++){
+  const r=answerSlot(i);
+  if(answerBoardState(e,time,i)==='filled'){filledAnswer(i,r,accent);continue}
+  box(r.x,r.y,r.w,r.h,Math.min(13,r.h*.22),'#ffffff0c','#ffffff28');drawNumber(i,r,accent,.65);
+  ctx.fillStyle='#ffffff44';ctx.font='750 '+Math.min(28,r.h*.46)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('—',r.x+r.w*.57,r.y+r.h/2);
+ }
+}
+function transferRect(i,p){
+ const target=answerSlot(i),ease=p*p*(3-2*p);
+ return {x:mix(REVEAL_RECT.x,target.x,ease),y:mix(REVEAL_RECT.y,target.y,ease),w:mix(REVEAL_RECT.w,target.w,ease),h:mix(REVEAL_RECT.h,target.h,ease)};
+}
+function movingAnswer(e,accent,time){
+ const p=transferProgress(e,time),ease=p*p*(3-2*p),r=transferRect(e.i,p),age=Math.max(0,time-e.start);
+ if(p>=1){filledAnswer(e.i,answerSlot(e.i),accent);return}
+ const radius=mix(32,Math.min(13,answerSlot(e.i).h*.22),ease);
+ ctx.save();ctx.shadowColor=accent+'50';ctx.shadowBlur=mix(28,0,ease);box(r.x,r.y,r.w,r.h,radius,accent);ctx.shadowBlur=0;
+ if(ease<.98){ctx.globalAlpha=1-ease;const sheen=ctx.createLinearGradient(r.x,r.y,r.x+r.w,r.y+r.h);sheen.addColorStop(0,'#ffffff26');sheen.addColorStop(1,'#ffffff00');box(r.x+3,r.y+3,r.w-6,r.h-6,Math.max(2,radius-3),sheen);ctx.globalAlpha=1;ctx.save();ctx.globalAlpha=1-ease;ctx.fillStyle='#0b2542';ctx.font='800 '+Math.max(12,30*(1-ease))+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('CORRECT ANSWER',r.x+r.w/2,r.y+mix(38,8,ease),r.w-20);ctx.restore()}
+ drawAnswerText(e.r.answer,r,ease);if(ease>.35)drawNumber(e.i,r,accent,(ease-.35)/.65,true);ctx.restore();
+ if(age<.85&&p===0){ctx.save();ctx.globalAlpha=Math.max(0,1-age/.85);for(let i=0;i<18;i++){const angle=i*2.39996,d=65+age*170,x=SAFE.cx+Math.cos(angle)*(SAFE.w*.48+d),y=REVEAL_RECT.y+REVEAL_RECT.h/2+Math.sin(angle)*d;ctx.fillStyle=i%2?accent:'#ffffff';ctx.translate(x,y);ctx.rotate(angle+age*2);ctx.fillRect(-4,-10,8,20);ctx.rotate(-angle-age*2);ctx.translate(-x,-y)}ctx.restore()}
 }
 function paint(time){
  const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),[bg,bg2,accent]=palettes[$('style').value]||palettes.gold;
@@ -103,7 +150,7 @@ function paint(time){
   textBlock(e.type==='intro'?($('title').value||'General Knowledge'):'How many did you get?',isOutro?793:879,94,'#0b2542',5,690,430);
   box(SAFE.x+34,isOutro?1000:1150,SAFE.w-68,150,22,accent);
   textBlock(e.type==='intro'?'Can you get '+rows.length+'/'+rows.length+'?':'Comment your score',isOutro?1075:1225,55,'#0b2542',2,670,108);
-  if(isOutro)answerHistory(e,accent);return;
+  if(isOutro)answerHistory(e,accent,time);return;
  }
  const total=Math.max(1,rows.length),gap=8,seg=(SAFE.w-gap*(total-1))/total;
  for(let i=0;i<total;i++)box(SAFE.x+i*(seg+gap),400,seg,12,6,i<=e.i?accent:'#ffffff32');
@@ -112,13 +159,10 @@ function paint(time){
  ctx.save();ctx.shadowColor='#00000055';ctx.shadowBlur=32;ctx.shadowOffsetY=13;box(SAFE.x,522,SAFE.w,426,32,'#ffffff');ctx.restore();
  box(SAFE.cx-56,557,112,7,3,accent);
  textBlock(e.r.question,744,76,'#0b2542',8,SAFE.w-100,336);
- const ay=978,ah=231;
+ const ay=REVEAL_RECT.y,ah=REVEAL_RECT.h;
+ answerHistory(e,accent,time);
  if(e.type==='answer'){
-  const age=Math.max(0,time-e.start),revealScale=1+.025*Math.sin(Math.min(1,age/.42)*Math.PI);ctx.save();ctx.translate(SAFE.cx,ay+ah/2);ctx.scale(revealScale,revealScale);ctx.translate(-SAFE.cx,-ay-ah/2);ctx.shadowColor=accent+'60';ctx.shadowBlur=28;box(SAFE.x,ay,SAFE.w,ah,32,accent);ctx.shadowBlur=0;
-  const sheen=ctx.createLinearGradient(SAFE.x,ay,SAFE.x+SAFE.w,ay+ah);sheen.addColorStop(0,'#ffffff26');sheen.addColorStop(1,'#ffffff00');box(SAFE.x+5,ay+5,SAFE.w-10,ah-10,28,sheen);
-  textBlock('CORRECT ANSWER',ay+38,30,'#0b2542',1,710,40,750);
-  textBlock(e.r.answer,ay+139,72,'#0b2542',5,SAFE.w-90,151);ctx.restore();
-  if(age<.85){ctx.save();ctx.globalAlpha=Math.max(0,1-age/.85);for(let i=0;i<18;i++){const angle=i*2.39996,r=65+age*170,x=SAFE.cx+Math.cos(angle)*(SAFE.w*.48+r),y=ay+ah/2+Math.sin(angle)*r;ctx.fillStyle=i%2?accent:'#ffffff';ctx.translate(x,y);ctx.rotate(angle+age*2);ctx.fillRect(-4,-10,8,20);ctx.rotate(-angle-age*2);ctx.translate(-x,-y)}ctx.restore()}
+  movingAnswer(e,accent,time);
  }else{
   box(SAFE.x,ay,SAFE.w,ah,32,'#ffffff14','#ffffff40');
   const counting=time-e.start>=e.read,remaining=Math.max(0,e.end-time),fraction=counting?Math.min(1,remaining/e.think):1;
@@ -128,7 +172,6 @@ function paint(time){
   const pulse=counting?1+.08*Math.exp(-8*((time-e.start-e.read)%1)):1;textBlock(counting?String(Math.ceil(remaining)):'?',y,58*pulse,accent,1,125,72);
   textBlock(counting?'TIME LEFT':'GET READY',ay+192,28,'#ffffff',1,700,36,700);
  }
- answerHistory(e,accent);
 }
 function changed(redraw){$('paceValue').textContent=$('pace').value+' words/min';if(playing)pause();if(redraw)renderRows();const t=timeline();$('timeline').max=t.total;$('script').value=[introLine(),...rows.flatMap((r,i)=>[questionLine(i),'[Wait '+$('think').value+' seconds]',answerLine(i),'[Pause '+$('reveal').value+' seconds]']),outroLine()].join('\n\n');$('caption').value=($('title').value||'Quiz time')+'! How many out of '+rows.length+' did you get? Comment your score. #quiz #trivia #generalknowledge #chipinquizzes'+(musicAttribution()?'\n\n'+musicAttribution():'');$('audioStatus').textContent=guidedValid()?'Guided recording saved · '+t.total.toFixed(1)+'s · questions and answers synced.':whole?.cues?'Recording is out of date. Record again or remove it before exporting.':whole?'Legacy voiceover · not individually timed. Record again for automatic synchronisation.':'No guided recording yet.';$('recordReview').disabled=!whole&&!rows.some(r=>r.audio);$('clearAll').disabled=!whole&&!rows.some(r=>r.audio);pos=Math.min(pos,t.total);paint(pos);updateClock()}
 function updateClock(){$('timeline').value=pos;const f=s=>Math.floor(s/60)+':'+String(Math.floor(s)%60).padStart(2,'0');$('clock').textContent=f(pos)+' / '+f(timeline().total)}
