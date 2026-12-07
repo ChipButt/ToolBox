@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V9 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V10 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V9</small></h1><div class="layout"><div>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V10</small></h1><div class="layout"><div>
 <section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Style<select id="style"><option value="gold">Chip In · Navy &amp; gold</option><option value="detective">Graphite &amp; gold</option><option value="chalk">Deep teal &amp; gold</option><option value="christmas">Festive green &amp; gold</option><option value="pop">Royal blue &amp; gold</option></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
@@ -15,7 +15,7 @@ const canvas=$('canvas'),ctx=canvas.getContext('2d',{alpha:false}),fields=['titl
 let bank=[],rows=[],whole=null,draftId=null,used=new Set(),drafts=[],db,rec=null,recordStream=null,playing=false,raf=0,pos=0,playStart=0,sound=null,audioCtx=null,exporting=false,guide=null,guideRaf=0,playToken=0,musicLibrary=[],musicPreviewUrl=null,musicBusy=false;
 const BUILTIN_MUSIC=[{"id":"km-game-show","name":"Happy Happy Game Show","style":"Lively game-show blues","duration":159,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600006","media":"https://upload.wikimedia.org/wikipedia/commons/1/14/Happy_Happy_Game_Show_%28ISRC_USUAN1600006%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Happy%20Game%20Show.mp3"},{"id":"km-funkorama","name":"Funkorama","style":"Funky bass and drums","duration":201,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474","media":"https://upload.wikimedia.org/wikipedia/commons/c/cf/Funkorama_%28ISRC_USUAN1100474%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3"},{"id":"km-wallpaper","name":"Wallpaper","style":"Light contemporary groove","duration":220,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843","media":"https://upload.wikimedia.org/wikipedia/commons/1/1e/Wallpaper_%28ISRC_USUAN1100843%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3"},{"id":"km-rocket","name":"Son of a Rocket","style":"Upbeat electronic groove","duration":240,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300045","media":"https://upload.wikimedia.org/wikipedia/commons/c/c5/Son_of_a_Rocket_%28ISRC_USUAN1300045%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Son%20Of%20A%20Rocket.mp3"}];
 const musicCatalog=()=>[...BUILTIN_MUSIC,...musicLibrary];
-const palettes={gold:['#071b33','#153e63','#f8c519'],detective:['#19232e','#3a4a57','#f8c519'],chalk:['#082e38','#17636b','#f8c519'],christmas:['#0b302b','#205a46','#f8c519'],pop:['#101d49','#244d9b','#f8c519']};
+const palettes={gold:['#fffaf0','#eee4d1','#d6a400'],detective:['#f5f0e7','#e0e8e8','#a87935'],chalk:['#f0f7f2','#dcebe4','#197b72'],christmas:['#faf4e9','#e7eee4','#a93b3b'],pop:['#fbf0f3','#eee4f5','#c64b7a']};
 const norm=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const key=r=>norm(r.question)+'|'+norm(r.answer);
 const cfg=()=>Object.fromEntries(fields.map(id=>[id,$(id).value]));
@@ -23,7 +23,7 @@ const number=(v,min,max,fallback)=>Math.min(max,Math.max(min,Number(v)||fallback
 const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random();
 const status=s=>$('status').textContent=s;
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const logo=new Image();logo.src='../../chip_in_logo.png';logo.onload=()=>paint(pos);
+let logoCrop=null;const logo=new Image();logo.src='../../chip_in_logo.png';logo.onload=()=>{try{const c=document.createElement('canvas');c.width=logo.naturalWidth;c.height=logo.naturalHeight;const x=c.getContext('2d');x.drawImage(logo,0,0);const d=x.getImageData(0,0,c.width,c.height).data;let l=c.width,t=c.height,rr=0,bb=0;for(let y=0;y<c.height;y+=2)for(let xx=0;xx<c.width;xx+=2)if(d[(y*c.width+xx)*4+3]>12){l=Math.min(l,xx);t=Math.min(t,y);rr=Math.max(rr,xx);bb=Math.max(bb,y)}if(rr>l&&bb>t)logoCrop={x:l,y:t,w:rr-l+1,h:bb-t+1}}catch{}paint(pos)};
 function setArt(){paint(pos)}
 function usable(r){return r.question&&r.answer&&r.question.length<300&&r.answer.length<140&&!/^(guess the performer|which country is represented by these christmas traditions|name (the|this) (song|person|picture|celebrity|logo|flag)|identify (the|this)|what (song|film|person) is this)/i.test(r.question)&&!/\b(in (this|the) (picture|image|clip|photo)|shown (here|below|above)|listen to|audio clip|pictured|pictured here|these images|this sound)\b/i.test(r.question)&&!((r.occurrences||[]).length&&(r.occurrences||[]).every(o=>/\b(picture|pictures|audio|music clip|sound clip|image|visual|logos)\b/i.test(o.round||'')))}
 function candidates(exclude=new Set(),ignoreUsed=false){const terms=norm($('search').value).split(' ').filter(Boolean),scope=$('scope').value,letter=norm($('letter').value);return bank.filter(r=>{const k=key(r);if(exclude.has(k)||(!ignoreUsed&&used.has(k))||letter&&!norm(r.answer).startsWith(letter))return false;const category=(r.occurrences||[]).map(o=>(o.quiz||'')+' '+(o.round||'')).join(' '),hay=norm(scope==='question'?r.question:scope==='answer'?r.answer:scope==='round'?category:r.question+' '+r.answer+' '+category);return terms.every(t=>hay.includes(t))})}
@@ -71,110 +71,60 @@ const SAFE={x:(W-816)/2,w:816,cx:W/2};
 function box(x,y,w,h,r,fill,stroke){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=3;ctx.stroke()}}
 function wrapped(text,initial,width,height,maxLines,weight=800){let lines=[],size=initial;const words=String(text||'').trim().split(/\s+/).filter(Boolean);for(;size>=18;size-=2){ctx.font=weight+' '+size+'px system-ui,sans-serif';lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.18<=height&&lines.every(l=>ctx.measureText(l).width<=width))break}return {lines,size:Math.max(18,size)}}
 function textBlock(text,y,size,color,maxLines=5,width=SAFE.w-88,height=450,weight=800){const a=wrapped(text,size,width,height,maxLines,weight);ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((l,i)=>ctx.fillText(l,SAFE.cx,y+(i-(a.lines.length-1)/2)*a.size*1.18,width))}
-// Fixed numbered board, visible from question one, with a one-second card transfer.
-const TRANSFER_SECONDS=1;
-const REVEAL_RECT={x:SAFE.x,y:978,w:SAFE.w,h:231};
-const mix=(a,b,t)=>a+(b-a)*t;
-const clamp01=t=>Math.max(0,Math.min(1,t));
-const smooth=t=>{t=clamp01(t);return t*t*(3-2*t)};
-const spring=t=>{t=clamp01(t);const end=1-Math.exp(-7.5)*Math.cos(10.5);return (1-Math.exp(-7.5*t)*Math.cos(10.5*t))/end;};
+// Clean editorial quiz layout: full-bleed colour, transparent brand mark and typography only.
+const TRANSFER_SECONDS=1,REVEAL_CX=SAFE.cx,REVEAL_Y=1080,REVEAL_SIZE=86;
+const mix=(a,b,t)=>a+(b-a)*t,clamp01=t=>Math.max(0,Math.min(1,t));
+const spring=t=>{t=clamp01(t);const end=1-Math.exp(-7.5)*Math.cos(10.5);return (1-Math.exp(-7.5*t)*Math.cos(10.5*t))/end};
 function answerSlot(i,total=rows.length){
- const cols=total===1?1:total>10?3:2,slots=Math.ceil(Math.max(1,total)/cols),gap=9,top=1286,available=324,w=(SAFE.w-gap*(cols-1))/cols,h=Math.min(97,(available-gap*(slots-1))/slots);
- const row=Math.floor(i/cols),col=i%cols,inRow=Math.min(cols,total-row*cols),left=SAFE.cx-(inRow*w+(inRow-1)*gap)/2;
- return {x:left+col*(w+gap)+7,y:top+row*(h+gap),w:w-14,h};
+ const cols=total>10?3:total===1?1:2,gap=cols===3?20:34,colW=(SAFE.w-gap*(cols-1))/cols,rowCount=Math.ceil(Math.max(1,total)/cols),rowH=Math.min(100,360/rowCount),boardTop=1300;
+ const row=Math.floor(i/cols),col=i%cols,inRow=Math.min(cols,total-row*cols),left=SAFE.cx-(inRow*colW+(inRow-1)*gap)/2,x=left+col*(colW+gap);
+ return {x,y:boardTop+row*rowH,w:colW,h:rowH,numberX:x+3,answerW:colW-54,answerCx:x+48+(colW-54)/2,cy:boardTop+row*rowH+rowH/2};
 }
-function transferProgress(e,time){
- if(e.type!=='answer')return 0;
- return Math.min(1,Math.max(0,(time-(e.end-TRANSFER_SECONDS))/TRANSFER_SECONDS));
-}
-function answerBoardState(e,time,i){
- if(e.type==='outro')return 'filled';
- if(!Number.isInteger(e.i)||i>e.i)return 'empty';
- if(i<e.i)return 'filled';
- if(e.type==='answer'&&transferProgress(e,time)>=1)return 'filled';
- return 'empty';
-}
-function fittedAnswer(text,size,width,height){
+function transferProgress(e,time){return e.type==='answer'?clamp01((time-(e.end-TRANSFER_SECONDS))/TRANSFER_SECONDS):0}
+function answerBoardState(e,time,i){if(e.type==='outro')return 'filled';if(!Number.isInteger(e.i)||i>e.i)return 'empty';if(i<e.i)return 'filled';if(e.type==='answer'&&transferProgress(e,time)>=1)return 'filled';return 'empty'}
+function fitEditorial(text,size,width,height,maxLines=4,weight=750,family='Georgia,serif'){
  const words=String(text||'').trim().split(/\s+/).filter(Boolean);let lines=[];
- for(size=Math.floor(size);size>=9;size--){
-  ctx.font='800 '+size+'px system-ui';lines=[];let line='';
-  for(const word of words){let next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}
-  if(line)lines.push(line);
-  if(lines.length*size*1.14<=height&&lines.every(l=>ctx.measureText(l).width<=width))return {lines,size};
- }
- return {lines,size:9};
+ for(size=Math.floor(size);size>=14;size--){ctx.font=weight+' '+size+'px '+family;lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.15<=height&&lines.every(l=>ctx.measureText(l).width<=width))return {lines,size}}
+ return {lines,size:14}
 }
-function drawNumber(i,r,accent,alpha=1,filled=false){
- const radius=Math.min(17,r.h*.25),cx=r.x+radius+9,cy=r.y+r.h/2;
- ctx.save();ctx.globalAlpha*=alpha;ctx.fillStyle=filled?'#102034':accent;ctx.beginPath();ctx.arc(cx,cy,radius,0,Math.PI*2);ctx.fill();
- ctx.fillStyle=filled?accent:'#102034';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='800 '+Math.min(20,radius*1.25)+'px system-ui';ctx.fillText(String(i+1),cx,cy);ctx.restore();
+function editorialText(text,cx,cy,size,color,width,height,maxLines=4,weight=750){
+ const a=fitEditorial(text,size,width,height,maxLines,weight);ctx.save();ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px Georgia,serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,i)=>ctx.fillText(line,cx,cy+(i-(a.lines.length-1)/2)*a.size*1.15,width));ctx.restore()
 }
-function drawAnswerText(text,r,p){
- const radius=Math.min(17,r.h*.25),left=r.x+mix(44,2*radius+18,p),right=r.x+r.w-mix(44,10,p),top=r.y+mix(64,5,p),bottom=r.y+r.h-mix(16,5,p),width=Math.max(1,right-left),height=Math.max(1,bottom-top);
- const a=fittedAnswer(text,mix(72,Math.min(37,r.h*.58),p),width,height);
- ctx.save();ctx.beginPath();ctx.rect(left,top,width,height);ctx.clip();ctx.font='800 '+a.size+'px system-ui';ctx.fillStyle='#0b2542';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((l,j)=>ctx.fillText(l,(left+right)/2,(top+bottom)/2+(j-(a.lines.length-1)/2)*a.size*1.14,width));ctx.restore();
+function drawBrand(){
+ if(!logo.complete||!logo.naturalWidth)return;const c=logoCrop||{x:0,y:0,w:logo.naturalWidth,h:logo.naturalHeight},scale=Math.min(490/c.w,128/c.h),w=c.w*scale,h=c.h*scale;
+ ctx.drawImage(logo,c.x,c.y,c.w,c.h,SAFE.cx-w/2,78,w,h)
 }
-function filledAnswer(i,r,accent){box(r.x,r.y,r.w,r.h,Math.min(13,r.h*.22),accent);drawAnswerText(rows[i].answer,r,1);drawNumber(i,r,accent,1,true)}
+function drawBoardEntry(i,slot,accent,state){
+ ctx.save();ctx.textBaseline='middle';ctx.textAlign='left';ctx.fillStyle=accent;ctx.font='800 '+(rows.length>10?19:22)+'px system-ui,sans-serif';ctx.fillText(String(i+1).padStart(2,'0'),slot.numberX,slot.cy);
+ if(state==='filled'){const a=fitEditorial(rows[i].answer,rows.length>10?25:31,slot.answerW,slot.h-8,2,700);ctx.fillStyle='#102b49';ctx.font='700 '+a.size+'px Georgia,serif';ctx.textAlign='center';a.lines.forEach((line,j)=>ctx.fillText(line,slot.answerCx,slot.cy+(j-(a.lines.length-1)/2)*a.size*1.12,slot.answerW))}
+ else if(state==='empty'){ctx.fillStyle='#b6ad9e';ctx.font='500 '+(rows.length>10?22:27)+'px Georgia,serif';ctx.textAlign='center';ctx.fillText('?',slot.answerCx,slot.cy)}
+ ctx.restore()
+}
 function answerHistory(e,accent,time){
- if(!rows.length)return;
- box(SAFE.x,1230,SAFE.w,393,30,'#07172bdc','#ffffff20');
- box(SAFE.x+22,1250,4,26,2,accent);
- textBlock('ANSWER BOARD',1263,27,'#f4ead6',1,SAFE.w-72,34,800);
- for(let i=0;i<rows.length;i++){
-  const r=answerSlot(i),state=answerBoardState(e,time,i),isFilled=state==='filled',isMoving=e.type==='answer'&&e.i===i&&transferProgress(e,time)>0&&transferProgress(e,time)<1;
-  if(isMoving){box(r.x,r.y,r.w,r.h,Math.min(15,r.h*.25),'#ffffff08',accent+'60');continue}
-  if(isFilled){filledAnswer(i,r,accent);continue}
-  box(r.x,r.y,r.w,r.h,Math.min(15,r.h*.25),'#ffffff0b','#ffffff26');
-  const radius=Math.min(16,r.h*.23),cx=r.x+radius+9,cy=r.y+r.h/2;
-  ctx.save();ctx.strokeStyle=accent+'a0';ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx,cy,radius,0,Math.PI*2);ctx.stroke();
-  ctx.fillStyle='#fffaf0';ctx.font='700 '+Math.min(18,radius*1.15)+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(String(i+1).padStart(2,'0'),cx,cy);ctx.restore();
-  ctx.save();ctx.strokeStyle='#ffffff30';ctx.lineWidth=3;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(cx+radius+13,cy);ctx.lineTo(r.x+r.w-18,cy);ctx.stroke();ctx.restore();
- }
+ if(!rows.length)return;textBlock('ANSWERS SO FAR',1244,22,accent,1,SAFE.w,32,800);
+ for(let i=0;i<rows.length;i++){const slot=answerSlot(i),state=answerBoardState(e,time,i),moving=e.type==='answer'&&e.i===i&&transferProgress(e,time)>0&&transferProgress(e,time)<1;drawBoardEntry(i,slot,accent,moving?'moving':state)}
 }
-
 function transferRect(i,p){
- const target=answerSlot(i),ease=spring(p),arc=Math.sin(Math.PI*clamp01(p));
- return {x:mix(REVEAL_RECT.x,target.x,ease)+(i%2?1:-1)*24*arc,y:mix(REVEAL_RECT.y,target.y,ease)-54*arc,w:mix(REVEAL_RECT.w,target.w,ease),h:mix(REVEAL_RECT.h,target.h,ease)};
+ const slot=answerSlot(i),t=spring(p),arc=Math.sin(Math.PI*clamp01(p));
+ return {cx:mix(REVEAL_CX,slot.answerCx,t)+(i%2?13:-13)*arc,cy:mix(REVEAL_Y,slot.cy,t)-22*arc,size:mix(REVEAL_SIZE,Math.min(31,slot.h*.34),t),width:mix(SAFE.w-60,slot.answerW,t),height:mix(150,slot.h-8,t)}
+}
+function drawMovingAnswer(text,r,accent){
+ const a=fitEditorial(text,r.size,r.width,r.height,4,750);ctx.save();ctx.shadowColor=accent+'35';ctx.shadowBlur=10;ctx.fillStyle='#102b49';ctx.font='750 '+a.size+'px Georgia,serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,j)=>ctx.fillText(line,r.cx,r.cy+(j-(a.lines.length-1)/2)*a.size*1.15,r.width));ctx.restore()
 }
 function movingAnswer(e,accent,time){
- const p=transferProgress(e,time),ease=spring(p),r=transferRect(e.i,p),age=Math.max(0,time-e.start);
- if(p>=1){filledAnswer(e.i,answerSlot(e.i),accent);return}
- const slot=answerSlot(e.i),radius=mix(34,Math.min(15,slot.h*.25),ease),cx=r.x+r.w/2,cy=r.y+r.h/2;
- ctx.save();ctx.translate(cx,cy);ctx.rotate((1-ease)*((e.i%2?1:-1)*.035)+Math.sin(Math.PI*p)*.018);ctx.translate(-cx,-cy);
- ctx.shadowColor=accent+'55';ctx.shadowBlur=mix(34,8,ease);ctx.shadowOffsetY=mix(15,3,ease);box(r.x,r.y,r.w,r.h,radius,accent);ctx.shadowBlur=0;ctx.shadowOffsetY=0;
- const sheen=ctx.createLinearGradient(r.x,r.y,r.x+r.w,r.y+r.h);sheen.addColorStop(0,'#ffffff42');sheen.addColorStop(.55,'#ffffff0b');sheen.addColorStop(1,'#ffffff00');box(r.x+3,r.y+3,r.w-6,r.h-6,Math.max(3,radius-3),sheen);
- if(ease<.88){ctx.globalAlpha=1-smooth(ease/.88);ctx.fillStyle='#0b2542';ctx.font='800 '+Math.max(12,30*(1-ease))+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('CORRECT ANSWER',cx,r.y+mix(38,8,ease),Math.max(10,r.w-20))}
- drawAnswerText(e.r.answer,r,ease);if(ease>.32)drawNumber(e.i,r,accent,smooth((ease-.32)/.68),true);
- ctx.restore();
- if(p<.94){const target=answerSlot(e.i);ctx.save();ctx.globalAlpha=(1-p)*.24;ctx.strokeStyle=accent;ctx.lineWidth=3;ctx.setLineDash([7,12]);ctx.beginPath();ctx.moveTo(REVEAL_RECT.x+REVEAL_RECT.w/2,REVEAL_RECT.y+REVEAL_RECT.h);ctx.quadraticCurveTo(SAFE.cx+(e.i%2?120:-120),1160,target.x+target.w/2,target.y);ctx.stroke();ctx.setLineDash([]);ctx.restore()}
- if(age<.32){ctx.save();ctx.globalAlpha=Math.max(0,1-age/.32)*.28;for(let i=0;i<7;i++){const a=i*2.39996,d=28+age*80,x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d;ctx.fillStyle=i%2?accent:'#ffffff';ctx.beginPath();ctx.arc(x,y,2.5,0,Math.PI*2);ctx.fill()}ctx.restore()}
+ const p=transferProgress(e,time),r=transferRect(e.i,p);if(p>=1){drawBoardEntry(e.i,answerSlot(e.i),accent,'filled');return}
+ if(p<.12)textBlock('THE ANSWER',1000,23,accent,1,SAFE.w,34,800);drawMovingAnswer(e.r.answer,r,accent)
 }
-
 function paint(time){
  const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),[bg,bg2,accent]=palettes[$('style').value]||palettes.gold;
- const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,bg2);g.addColorStop(.48,bg);g.addColorStop(1,'#071323');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- ctx.save();const glow=ctx.createRadialGradient(SAFE.cx,690,80,SAFE.cx,690,1050);glow.addColorStop(0,'#fff4d51c');glow.addColorStop(.52,accent+'0b');glow.addColorStop(1,'#00000000');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);const vignette=ctx.createRadialGradient(SAFE.cx,H*.48,H*.2,SAFE.cx,H*.48,H*.78);vignette.addColorStop(0,'#00000000');vignette.addColorStop(1,'#02091466');ctx.fillStyle=vignette;ctx.fillRect(0,0,W,H);ctx.restore();
- ctx.save();for(let i=0;i<3;i++){const x=SAFE.x+95+i*(SAFE.w-190)/2,light=ctx.createRadialGradient(x,80,1,x,80,150);light.addColorStop(0,accent+'19');light.addColorStop(1,accent+'00');ctx.fillStyle=light;ctx.fillRect(x-150,0,300,230)}ctx.restore();
- ctx.save();ctx.shadowColor='#00000040';ctx.shadowBlur=26;ctx.shadowOffsetY=9;box(SAFE.x,166,SAFE.w,196,36,'#fffaf0');ctx.restore();box(SAFE.x+5,171,SAFE.w-10,186,32,null,accent+'45');
- if(logo.complete&&logo.naturalWidth){const scale=Math.min(470/logo.naturalWidth,125/logo.naturalHeight);ctx.drawImage(logo,SAFE.cx-logo.naturalWidth*scale/2,264-logo.naturalHeight*scale/2,logo.naturalWidth*scale,logo.naturalHeight*scale)}else textBlock('CHIP IN',264,72,'#092441',1);
- if(e.type==='intro'||e.type==='outro'){
-  const isOutro=e.type==='outro';ctx.save();ctx.shadowColor='#00000055';ctx.shadowBlur=32;ctx.shadowOffsetY=12;box(SAFE.x,440,SAFE.w,isOutro?759:940,38,'#fffaf0');ctx.restore();box(SAFE.x+38,478,5,50,2,accent);
-  textBlock(e.type==='intro'?'LET’S PLAY':'THAT’S THE QUIZ',520,36,'#a17a35',1,SAFE.w-110,52,800);
-  textBlock(e.type==='intro'?($('title').value||'General Knowledge'):'How many did you get?',isOutro?748:850,92,'#102b49',4,SAFE.w-110,390,750);
-  box(SAFE.cx-48,isOutro?895:1052,96,5,3,accent);textBlock(e.type==='intro'?'Can you get '+rows.length+' out of '+rows.length+'?':'How did you score?',isOutro?972:1120,40,'#29425c',2,SAFE.w-120,100,650);
-  if(isOutro){box(SAFE.x+32,1110,SAFE.w-64,110,22,'#102b49');textBlock('THE ANSWERS',1164,29,'#fffaf0',1,SAFE.w-100,45,800);answerHistory(e,accent,time)}return;
- }
- const total=Math.max(1,rows.length),gap=8,seg=(SAFE.w-gap*(total-1))/total;for(let i=0;i<total;i++)box(SAFE.x+i*(seg+gap),397,seg,7,4,i===e.i?accent:i<e.i?'#fffaf07a':'#ffffff24');
- textBlock('ROUND '+String(e.i+1).padStart(2,'0')+'  /  '+String(total).padStart(2,'0'),438,24,'#f0dfbd',1,SAFE.w,36,750);
- ctx.save();ctx.shadowColor='#00000048';ctx.shadowBlur=32;ctx.shadowOffsetY=13;box(SAFE.x,486,SAFE.w,438,38,'#fffaf0');ctx.restore();box(SAFE.x+30,518,5,54,2,accent);
- textBlock('THE QUESTION',545,23,'#a17a35',1,SAFE.w-90,35,800);
- const question=wrapped(e.r.question,74,SAFE.w-112,300,7,750);ctx.save();ctx.font='750 '+question.size+'px Georgia,serif';ctx.fillStyle='#102b49';ctx.textAlign='center';ctx.textBaseline='middle';question.lines.forEach((line,i)=>ctx.fillText(line,SAFE.cx,700+(i-(question.lines.length-1)/2)*question.size*1.2,SAFE.w-112));ctx.restore();
- const ay=REVEAL_RECT.y,ah=REVEAL_RECT.h;answerHistory(e,accent,time);
+ const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,bg);g.addColorStop(.55,bg2);g.addColorStop(1,bg);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ const glow=ctx.createRadialGradient(SAFE.cx,690,30,SAFE.cx,690,950);glow.addColorStop(0,'#ffffff55');glow.addColorStop(.55,accent+'0b');glow.addColorStop(1,'#ffffff00');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);drawBrand();
+ if(e.type==='intro'){textBlock('LET’S PLAY',520,27,accent,1,SAFE.w,40,800);editorialText($('title').value||'General Knowledge',SAFE.cx,760,100,'#102b49',SAFE.w-80,430,4,750);textBlock(rows.length+' QUESTIONS',1015,27,'#69727b',1,SAFE.w,42,700);return}
+ if(e.type==='outro'){textBlock('THAT’S THE QUIZ',465,29,accent,1,SAFE.w,42,800);editorialText('How did you score?',SAFE.cx,760,74,'#102b49',SAFE.w-90,180,3,750);answerHistory(e,accent,time);return}
+ textBlock('QUESTION '+String(e.i+1).padStart(2,'0')+'  /  '+String(rows.length).padStart(2,'0'),410,25,accent,1,SAFE.w,38,800);
+ editorialText(e.r.question,SAFE.cx,675,79,'#102b49',SAFE.w-82,430,6,750);answerHistory(e,accent,time);
  if(e.type==='answer')movingAnswer(e,accent,time);
- else{box(SAFE.x,ay,SAFE.w,ah,34,'#ffffff0d','#ffffff26');const counting=time-e.start>=e.read,remaining=Math.max(0,e.end-time),fraction=counting?Math.min(1,remaining/e.think):1,y=ay+97,radius=62;
-  ctx.strokeStyle='#ffffff24';ctx.lineWidth=10;ctx.beginPath();ctx.arc(SAFE.cx,y,radius,0,Math.PI*2);ctx.stroke();ctx.strokeStyle=accent;ctx.lineCap='round';ctx.beginPath();ctx.arc(SAFE.cx,y,radius,-Math.PI/2,-Math.PI/2+Math.PI*2*fraction);ctx.stroke();ctx.lineCap='butt';
-  const pulse=counting?1+.035*Math.exp(-8*((time-e.start-e.read)%1)):1;textBlock(counting?String(Math.ceil(remaining)):'?',y,56*pulse,accent,1,125,72);textBlock(counting?'SECONDS LEFT':'THINK ABOUT IT',ay+190,23,'#f0dfbd',1,700,34,750);
- }
+ else{const counting=time-e.start>=e.read,remaining=Math.max(0,e.end-time);editorialText(counting?String(Math.ceil(remaining)):'?',SAFE.cx,1070,92,accent,200,120,1,750);textBlock(counting?'SECONDS LEFT':'THINK ABOUT IT',1160,22,'#747b80',1,SAFE.w,34,750)}
 }
 
 function changed(redraw){$('paceValue').textContent=$('pace').value+' words/min';if(playing)pause();if(redraw)renderRows();const t=timeline();$('timeline').max=t.total;$('script').value=[introLine(),...rows.flatMap((r,i)=>[questionLine(i),'[Wait '+$('think').value+' seconds]',answerLine(i),'[Pause '+$('reveal').value+' seconds]']),outroLine()].join('\n\n');$('caption').value=($('title').value||'Quiz time')+'! How many out of '+rows.length+' did you get? Comment your score. #quiz #trivia #generalknowledge #chipinquizzes'+(musicAttribution()?'\n\n'+musicAttribution():'');$('audioStatus').textContent=guidedValid()?'Guided recording saved · '+t.total.toFixed(1)+'s · questions and answers synced.':whole?.cues?'Recording is out of date. Record again or remove it before exporting.':whole?'Legacy voiceover · not individually timed. Record again for automatic synchronisation.':'No guided recording yet.';$('recordReview').disabled=!whole&&!rows.some(r=>r.audio);$('clearAll').disabled=!whole&&!rows.some(r=>r.audio);pos=Math.min(pos,t.total);paint(pos);updateClock()}
