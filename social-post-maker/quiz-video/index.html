@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V10 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V11 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V10</small></h1><div class="layout"><div>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V11</small></h1><div class="layout"><div>
 <section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Style<select id="style"><option value="gold">Chip In · Navy &amp; gold</option><option value="detective">Graphite &amp; gold</option><option value="chalk">Deep teal &amp; gold</option><option value="christmas">Festive green &amp; gold</option><option value="pop">Royal blue &amp; gold</option></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
@@ -15,7 +15,7 @@ const canvas=$('canvas'),ctx=canvas.getContext('2d',{alpha:false}),fields=['titl
 let bank=[],rows=[],whole=null,draftId=null,used=new Set(),drafts=[],db,rec=null,recordStream=null,playing=false,raf=0,pos=0,playStart=0,sound=null,audioCtx=null,exporting=false,guide=null,guideRaf=0,playToken=0,musicLibrary=[],musicPreviewUrl=null,musicBusy=false;
 const BUILTIN_MUSIC=[{"id":"km-game-show","name":"Happy Happy Game Show","style":"Lively game-show blues","duration":159,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600006","media":"https://upload.wikimedia.org/wikipedia/commons/1/14/Happy_Happy_Game_Show_%28ISRC_USUAN1600006%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Happy%20Game%20Show.mp3"},{"id":"km-funkorama","name":"Funkorama","style":"Funky bass and drums","duration":201,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474","media":"https://upload.wikimedia.org/wikipedia/commons/c/cf/Funkorama_%28ISRC_USUAN1100474%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3"},{"id":"km-wallpaper","name":"Wallpaper","style":"Light contemporary groove","duration":220,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843","media":"https://upload.wikimedia.org/wikipedia/commons/1/1e/Wallpaper_%28ISRC_USUAN1100843%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3"},{"id":"km-rocket","name":"Son of a Rocket","style":"Upbeat electronic groove","duration":240,"builtin":true,"artist":"Kevin MacLeod","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300045","media":"https://upload.wikimedia.org/wikipedia/commons/c/c5/Son_of_a_Rocket_%28ISRC_USUAN1300045%29.mp3","fallback":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Son%20Of%20A%20Rocket.mp3"}];
 const musicCatalog=()=>[...BUILTIN_MUSIC,...musicLibrary];
-const palettes={gold:['#fffaf0','#eee4d1','#d6a400'],detective:['#f5f0e7','#e0e8e8','#a87935'],chalk:['#f0f7f2','#dcebe4','#197b72'],christmas:['#faf4e9','#e7eee4','#a93b3b'],pop:['#fbf0f3','#eee4f5','#c64b7a']};
+const palettes={gold:['#07152f','#254d83','#ffd44f'],detective:['#101824','#526477','#ffd784'],chalk:['#05282e','#176a70','#ffd65a'],christmas:['#09271e','#236044','#ffcf55'],pop:['#101943','#3d44aa','#ffcf56']};
 const norm=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const key=r=>norm(r.question)+'|'+norm(r.answer);
 const cfg=()=>Object.fromEntries(fields.map(id=>[id,$(id).value]));
@@ -23,7 +23,14 @@ const number=(v,min,max,fallback)=>Math.min(max,Math.max(min,Number(v)||fallback
 const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random();
 const status=s=>$('status').textContent=s;
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let logoCrop=null;const logo=new Image();logo.src='../../chip_in_logo.png';logo.onload=()=>{try{const c=document.createElement('canvas');c.width=logo.naturalWidth;c.height=logo.naturalHeight;const x=c.getContext('2d');x.drawImage(logo,0,0);const d=x.getImageData(0,0,c.width,c.height).data;let l=c.width,t=c.height,rr=0,bb=0;for(let y=0;y<c.height;y+=2)for(let xx=0;xx<c.width;xx+=2)if(d[(y*c.width+xx)*4+3]>12){l=Math.min(l,xx);t=Math.min(t,y);rr=Math.max(rr,xx);bb=Math.max(bb,y)}if(rr>l&&bb>t)logoCrop={x:l,y:t,w:rr-l+1,h:bb-t+1}}catch{}paint(pos)};
+let logoCrop=null,reverseLogo=null;const logo=new Image();logo.src='../../chip_in_logo.png';
+logo.onload=()=>{try{
+ const c=document.createElement('canvas');c.width=logo.naturalWidth;c.height=logo.naturalHeight;const x=c.getContext('2d');x.drawImage(logo,0,0);
+ const frame=x.getImageData(0,0,c.width,c.height),d=frame.data;let l=c.width,t=c.height,rr=0,bb=0;
+ for(let y=0;y<c.height;y++)for(let xx=0;xx<c.width;xx++){const k=(y*c.width+xx)*4;if(d[k+3]>12){l=Math.min(l,xx);t=Math.min(t,y);rr=Math.max(rr,xx);bb=Math.max(bb,y)}if(d[k+3]&&d[k+2]>d[k]+6&&d[k]<120){d[k]=248;d[k+1]=248;d[k+2]=244}}
+ x.putImageData(frame,0,0);reverseLogo=c;if(rr>l&&bb>t)logoCrop={x:l,y:t,w:rr-l+1,h:bb-t+1}
+ }catch{}paint(pos)};
+
 function setArt(){paint(pos)}
 function usable(r){return r.question&&r.answer&&r.question.length<300&&r.answer.length<140&&!/^(guess the performer|which country is represented by these christmas traditions|name (the|this) (song|person|picture|celebrity|logo|flag)|identify (the|this)|what (song|film|person) is this)/i.test(r.question)&&!/\b(in (this|the) (picture|image|clip|photo)|shown (here|below|above)|listen to|audio clip|pictured|pictured here|these images|this sound)\b/i.test(r.question)&&!((r.occurrences||[]).length&&(r.occurrences||[]).every(o=>/\b(picture|pictures|audio|music clip|sound clip|image|visual|logos)\b/i.test(o.round||'')))}
 function candidates(exclude=new Set(),ignoreUsed=false){const terms=norm($('search').value).split(' ').filter(Boolean),scope=$('scope').value,letter=norm($('letter').value);return bank.filter(r=>{const k=key(r);if(exclude.has(k)||(!ignoreUsed&&used.has(k))||letter&&!norm(r.answer).startsWith(letter))return false;const category=(r.occurrences||[]).map(o=>(o.quiz||'')+' '+(o.round||'')).join(' '),hay=norm(scope==='question'?r.question:scope==='answer'?r.answer:scope==='round'?category:r.question+' '+r.answer+' '+category);return terms.every(t=>hay.includes(t))})}
@@ -71,60 +78,95 @@ const SAFE={x:(W-816)/2,w:816,cx:W/2};
 function box(x,y,w,h,r,fill,stroke){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=3;ctx.stroke()}}
 function wrapped(text,initial,width,height,maxLines,weight=800){let lines=[],size=initial;const words=String(text||'').trim().split(/\s+/).filter(Boolean);for(;size>=18;size-=2){ctx.font=weight+' '+size+'px system-ui,sans-serif';lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.18<=height&&lines.every(l=>ctx.measureText(l).width<=width))break}return {lines,size:Math.max(18,size)}}
 function textBlock(text,y,size,color,maxLines=5,width=SAFE.w-88,height=450,weight=800){const a=wrapped(text,size,width,height,maxLines,weight);ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((l,i)=>ctx.fillText(l,SAFE.cx,y+(i-(a.lines.length-1)/2)*a.size*1.18,width))}
-// Clean editorial quiz layout: full-bleed colour, transparent brand mark and typography only.
-const TRANSFER_SECONDS=1,REVEAL_CX=SAFE.cx,REVEAL_Y=1080,REVEAL_SIZE=86;
+// Broadcast motion graphics: full-bleed sweeping artwork, direct high-contrast typography.
+const TRANSFER_SECONDS=1,REVEAL_CX=SAFE.cx,REVEAL_Y=1040,REVEAL_SIZE=100;
 const mix=(a,b,t)=>a+(b-a)*t,clamp01=t=>Math.max(0,Math.min(1,t));
+const smooth=t=>{t=clamp01(t);return t*t*(3-2*t)};
 const spring=t=>{t=clamp01(t);const end=1-Math.exp(-7.5)*Math.cos(10.5);return (1-Math.exp(-7.5*t)*Math.cos(10.5*t))/end};
+const typeFamily='"Arial Black",Arial,sans-serif';
 function answerSlot(i,total=rows.length){
- const cols=total>10?3:total===1?1:2,gap=cols===3?20:34,colW=(SAFE.w-gap*(cols-1))/cols,rowCount=Math.ceil(Math.max(1,total)/cols),rowH=Math.min(100,360/rowCount),boardTop=1300;
+ const cols=total>10?3:total===1?1:2,gap=cols===3?24:44,colW=(SAFE.w-gap*(cols-1))/cols,rowCount=Math.ceil(Math.max(1,total)/cols),rowH=Math.min(107,390/rowCount),boardTop=1290;
  const row=Math.floor(i/cols),col=i%cols,inRow=Math.min(cols,total-row*cols),left=SAFE.cx-(inRow*colW+(inRow-1)*gap)/2,x=left+col*(colW+gap);
- return {x,y:boardTop+row*rowH,w:colW,h:rowH,numberX:x+3,answerW:colW-54,answerCx:x+48+(colW-54)/2,cy:boardTop+row*rowH+rowH/2};
+ return {x,y:boardTop+row*rowH,w:colW,h:rowH,numberX:x+3,answerW:colW-62,answerCx:x+56+(colW-62)/2,cy:boardTop+row*rowH+rowH/2}
 }
 function transferProgress(e,time){return e.type==='answer'?clamp01((time-(e.end-TRANSFER_SECONDS))/TRANSFER_SECONDS):0}
 function answerBoardState(e,time,i){if(e.type==='outro')return 'filled';if(!Number.isInteger(e.i)||i>e.i)return 'empty';if(i<e.i)return 'filled';if(e.type==='answer'&&transferProgress(e,time)>=1)return 'filled';return 'empty'}
-function fitEditorial(text,size,width,height,maxLines=4,weight=750,family='Georgia,serif'){
+function fitEditorial(text,size,width,height,maxLines=5,weight=800,family=typeFamily){
  const words=String(text||'').trim().split(/\s+/).filter(Boolean);let lines=[];
- for(size=Math.floor(size);size>=14;size--){ctx.font=weight+' '+size+'px '+family;lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.15<=height&&lines.every(l=>ctx.measureText(l).width<=width))return {lines,size}}
- return {lines,size:14}
+ for(size=Math.floor(size);size>=12;size--){ctx.font=weight+' '+size+'px '+family;lines=[];let line='';for(const word of words){const next=(line+' '+word).trim();if(line&&ctx.measureText(next).width>width){lines.push(line);line=word}else line=next}if(line)lines.push(line);if(lines.length<=maxLines&&lines.length*size*1.13<=height&&lines.every(l=>ctx.measureText(l).width<=width))return {lines,size}}
+ return {lines,size:12}
 }
-function editorialText(text,cx,cy,size,color,width,height,maxLines=4,weight=750){
- const a=fitEditorial(text,size,width,height,maxLines,weight);ctx.save();ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px Georgia,serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,i)=>ctx.fillText(line,cx,cy+(i-(a.lines.length-1)/2)*a.size*1.15,width));ctx.restore()
+function editorialText(text,cx,cy,size,color,width,height,maxLines=5,weight=800){
+ const a=fitEditorial(text,size,width,height,maxLines,weight);ctx.save();ctx.fillStyle=color;ctx.font=weight+' '+a.size+'px '+typeFamily;ctx.textAlign='center';ctx.textBaseline='middle';ctx.shadowColor='#00000062';ctx.shadowBlur=12;ctx.shadowOffsetY=4;a.lines.forEach((line,i)=>ctx.fillText(line,cx,cy+(i-(a.lines.length-1)/2)*a.size*1.13,width));ctx.restore()
 }
 function drawBrand(){
- if(!logo.complete||!logo.naturalWidth)return;const c=logoCrop||{x:0,y:0,w:logo.naturalWidth,h:logo.naturalHeight},scale=Math.min(490/c.w,128/c.h),w=c.w*scale,h=c.h*scale;
- ctx.drawImage(logo,c.x,c.y,c.w,c.h,SAFE.cx-w/2,78,w,h)
+ const c=logoCrop||(logo.naturalWidth?{x:0,y:0,w:logo.naturalWidth,h:logo.naturalHeight}:null);
+ if(reverseLogo&&c){const scale=Math.min(390/c.w,112/c.h),w=c.w*scale,h=c.h*scale;ctx.drawImage(reverseLogo,c.x,c.y,c.w,c.h,SAFE.cx-w/2,174,w,h)}
+ else {textBlock('CHIP IN',218,55,'#fff8e7',1,500,72,900)}
 }
 function drawBoardEntry(i,slot,accent,state){
- ctx.save();ctx.textBaseline='middle';ctx.textAlign='left';ctx.fillStyle=accent;ctx.font='800 '+(rows.length>10?19:22)+'px system-ui,sans-serif';ctx.fillText(String(i+1).padStart(2,'0'),slot.numberX,slot.cy);
- if(state==='filled'){const a=fitEditorial(rows[i].answer,rows.length>10?25:31,slot.answerW,slot.h-8,2,700);ctx.fillStyle='#102b49';ctx.font='700 '+a.size+'px Georgia,serif';ctx.textAlign='center';a.lines.forEach((line,j)=>ctx.fillText(line,slot.answerCx,slot.cy+(j-(a.lines.length-1)/2)*a.size*1.12,slot.answerW))}
- else if(state==='empty'){ctx.fillStyle='#b6ad9e';ctx.font='500 '+(rows.length>10?22:27)+'px Georgia,serif';ctx.textAlign='center';ctx.fillText('?',slot.answerCx,slot.cy)}
+ ctx.save();ctx.textBaseline='middle';ctx.textAlign='left';ctx.fillStyle=accent;ctx.font='900 '+(rows.length>10?26:33)+'px Arial,sans-serif';ctx.fillText(String(i+1).padStart(2,'0'),slot.numberX,slot.cy);
+ if(state==='filled'){const a=fitEditorial(rows[i].answer,rows.length>10?32:39,slot.answerW,slot.h-9,3,800);ctx.fillStyle='#ffffff';ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';a.lines.forEach((line,j)=>ctx.fillText(line,slot.answerCx,slot.cy+(j-(a.lines.length-1)/2)*a.size*1.13,slot.answerW))}
+ else if(state==='empty'){ctx.fillStyle='#b9c9dd';ctx.font='700 '+(rows.length>10?24:30)+'px Arial,sans-serif';ctx.textAlign='center';ctx.fillText('?',slot.answerCx,slot.cy)}
  ctx.restore()
 }
 function answerHistory(e,accent,time){
- if(!rows.length)return;textBlock('ANSWERS SO FAR',1244,22,accent,1,SAFE.w,32,800);
+ if(!rows.length)return;textBlock('ANSWERS SO FAR',1236,29,'#ffffff',1,SAFE.w,42,850);
  for(let i=0;i<rows.length;i++){const slot=answerSlot(i),state=answerBoardState(e,time,i),moving=e.type==='answer'&&e.i===i&&transferProgress(e,time)>0&&transferProgress(e,time)<1;drawBoardEntry(i,slot,accent,moving?'moving':state)}
 }
 function transferRect(i,p){
- const slot=answerSlot(i),t=spring(p),arc=Math.sin(Math.PI*clamp01(p));
- return {cx:mix(REVEAL_CX,slot.answerCx,t)+(i%2?13:-13)*arc,cy:mix(REVEAL_Y,slot.cy,t)-22*arc,size:mix(REVEAL_SIZE,Math.min(31,slot.h*.34),t),width:mix(SAFE.w-60,slot.answerW,t),height:mix(150,slot.h-8,t)}
-}
-function drawMovingAnswer(text,r,accent){
- const a=fitEditorial(text,r.size,r.width,r.height,4,750);ctx.save();ctx.shadowColor=accent+'35';ctx.shadowBlur=10;ctx.fillStyle='#102b49';ctx.font='750 '+a.size+'px Georgia,serif';ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,j)=>ctx.fillText(line,r.cx,r.cy+(j-(a.lines.length-1)/2)*a.size*1.15,r.width));ctx.restore()
+ const slot=answerSlot(i),t=spring(p),arc=Math.sin(Math.PI*clamp01(p)),size=rows.length>10?32:39;
+ return {cx:mix(REVEAL_CX,slot.answerCx,t)+(i%2?14:-14)*arc,cy:mix(REVEAL_Y,slot.cy,t)-24*arc,size:mix(REVEAL_SIZE,size,t),width:mix(SAFE.w-30,slot.answerW,t),height:mix(152,slot.h-9,t)}
 }
 function movingAnswer(e,accent,time){
  const p=transferProgress(e,time),r=transferRect(e.i,p);if(p>=1){drawBoardEntry(e.i,answerSlot(e.i),accent,'filled');return}
- if(p<.12)textBlock('THE ANSWER',1000,23,accent,1,SAFE.w,34,800);drawMovingAnswer(e.r.answer,r,accent)
+ const a=fitEditorial(e.r.answer,r.size,r.width,r.height,3,800);ctx.save();ctx.shadowColor='#00000077';ctx.shadowBlur=16;ctx.shadowOffsetY=4;ctx.fillStyle=p<.65?accent:'#ffffff';ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,j)=>ctx.fillText(line,r.cx,r.cy+(j-(a.lines.length-1)/2)*a.size*1.13,r.width));ctx.restore()
+}
+// Cache the painted background by palette; animate the highlights independently.
+const backdrops=new Map();
+function buildBackdrop(bg,bg2,accent){
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const g=x.createLinearGradient(80,0,960,H);g.addColorStop(0,bg);g.addColorStop(.48,bg2);g.addColorStop(1,'#060f21');x.fillStyle=g;x.fillRect(0,0,W,H);
+ // Broad folds and off-canvas colour ribbons create an asymmetric, layered backdrop.
+ function ribbon(fill,points){x.beginPath();x.moveTo(...points[0]);for(const p of points.slice(1)){if(p.length===6)x.bezierCurveTo(...p);else x.lineTo(...p)}x.closePath();x.fillStyle=fill;x.fill()}
+ const a=x.createLinearGradient(0,0,1080,1300);a.addColorStop(0,accent+'f0');a.addColorStop(.27,accent+'74');a.addColorStop(.6,accent+'16');a.addColorStop(1,accent+'00');
+ ribbon(a,[[-240,0],[300,-150,1180,-60,1190,330],[1040,470,1020,240,744,188],[300,105,70,420,-130,720],[-240,720]]);
+ const b=x.createLinearGradient(0,200,920,1800);b.addColorStop(0,bg2+'00');b.addColorStop(.4,'#b6d6ff2b');b.addColorStop(.75,'#ffffff0d');b.addColorStop(1,bg2+'12');
+ ribbon(b,[[-130,200],[360,40,390,470,1050,220],[1350,160,1300,390,1200,620],[660,920,300,500,-130,1010],[-130,200]]);
+ const d=x.createLinearGradient(0,1100,1080,1920);d.addColorStop(0,accent+'00');d.addColorStop(.4,accent+'1c');d.addColorStop(1,accent+'ac');
+ ribbon(d,[[1190,680],[750,1160,1220,1240,910,1510],[690,1730,160,1660,-180,1940],[1190,1940]]);
+ // Darken the reading area continuously, never with a rectangular card.
+ const shade=x.createRadialGradient(540,730,170,540,730,780);shade.addColorStop(0,'#061020d9');shade.addColorStop(.58,'#061020a6');shade.addColorStop(1,'#06102000');x.fillStyle=shade;x.fillRect(0,0,W,H);
+ const floor=x.createLinearGradient(0,1120,0,1790);floor.addColorStop(0,'#06102000');floor.addColorStop(.30,'#061020eb');floor.addColorStop(.75,'#061020ef');floor.addColorStop(1,'#06102055');x.fillStyle=floor;x.fillRect(0,1120,W,800);
+ const edge=x.createRadialGradient(540,870,420,540,870,1110);edge.addColorStop(0,'#00000000');edge.addColorStop(1,'#00000056');x.fillStyle=edge;x.fillRect(0,0,W,H);
+ // A fine seeded print grain breaks the sterile gradient without adding floating particles.
+ let seed=8731;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+ for(let i=0;i<24000;i++){const px=rand()*W,py=rand()*H;x.fillStyle=i%2?'#ffffff0c':'#00000012';x.fillRect(px,py,1.3,1.3)}
+ return c
+}
+function drawBackdrop(time,bg,bg2,accent){
+ const key=bg+bg2+accent;if(!backdrops.has(key))backdrops.set(key,buildBackdrop(bg,bg2,accent));ctx.drawImage(backdrops.get(key),0,0);
+ ctx.save();const drift=Math.sin(time*.35)*110,light=ctx.createRadialGradient(1060+drift,420,0,1060+drift,420,460);light.addColorStop(0,accent+'24');light.addColorStop(1,accent+'00');ctx.fillStyle=light;ctx.fillRect(0,0,W,H);ctx.restore()
 }
 function paint(time){
  const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),[bg,bg2,accent]=palettes[$('style').value]||palettes.gold;
- const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,bg);g.addColorStop(.55,bg2);g.addColorStop(1,bg);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
- const glow=ctx.createRadialGradient(SAFE.cx,690,30,SAFE.cx,690,950);glow.addColorStop(0,'#ffffff55');glow.addColorStop(.55,accent+'0b');glow.addColorStop(1,'#ffffff00');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);drawBrand();
- if(e.type==='intro'){textBlock('LET’S PLAY',520,27,accent,1,SAFE.w,40,800);editorialText($('title').value||'General Knowledge',SAFE.cx,760,100,'#102b49',SAFE.w-80,430,4,750);textBlock(rows.length+' QUESTIONS',1015,27,'#69727b',1,SAFE.w,42,700);return}
- if(e.type==='outro'){textBlock('THAT’S THE QUIZ',465,29,accent,1,SAFE.w,42,800);editorialText('How did you score?',SAFE.cx,760,74,'#102b49',SAFE.w-90,180,3,750);answerHistory(e,accent,time);return}
- textBlock('QUESTION '+String(e.i+1).padStart(2,'0')+'  /  '+String(rows.length).padStart(2,'0'),410,25,accent,1,SAFE.w,38,800);
- editorialText(e.r.question,SAFE.cx,675,79,'#102b49',SAFE.w-82,430,6,750);answerHistory(e,accent,time);
+ drawBackdrop(time,bg,bg2,accent);drawBrand();
+ if(e.type==='intro'){
+  editorialText($('title').value||'General Knowledge',SAFE.cx,735,118,'#ffffff',SAFE.w,480,5,900);
+  editorialText('Can you get '+rows.length+' out of '+rows.length+'?',SAFE.cx,1080,47,accent,SAFE.w,140,2,800);return
+ }
+ if(e.type==='outro'){
+  editorialText('How many did you get?',SAFE.cx,710,103,'#ffffff',SAFE.w,360,4,900);
+  editorialText('Comment your score',SAFE.cx,1040,44,accent,SAFE.w,100,2,800);answerHistory(e,accent,time);return
+ }
+ // Strong hierarchy, no boxed-in header, no progress bar or decorative rules.
+ ctx.save();ctx.fillStyle=accent;ctx.font='900 31px Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('QUESTION '+(e.i+1)+' OF '+rows.length,SAFE.cx,408);ctx.restore();
+ const qAge=Math.max(0,time-e.start),entry=e.type==='question'?smooth(qAge/.28):1;
+ ctx.save();ctx.globalAlpha=.62+.38*entry;editorialText(e.r.question,SAFE.cx,695+12*(1-entry),87,'#ffffff',SAFE.w,430,7,900);ctx.restore();
+ answerHistory(e,accent,time);
  if(e.type==='answer')movingAnswer(e,accent,time);
- else{const counting=time-e.start>=e.read,remaining=Math.max(0,e.end-time);editorialText(counting?String(Math.ceil(remaining)):'?',SAFE.cx,1070,92,accent,200,120,1,750);textBlock(counting?'SECONDS LEFT':'THINK ABOUT IT',1160,22,'#747b80',1,SAFE.w,34,750)}
+ else if(time-e.start>=e.read){const remaining=Math.max(0,e.end-time);editorialText(String(Math.ceil(remaining)),SAFE.cx,1050,108,accent,200,140,1,900)}
+ else{editorialText('?',SAFE.cx,1050,76,accent,200,120,1,900)}
 }
 
 function changed(redraw){$('paceValue').textContent=$('pace').value+' words/min';if(playing)pause();if(redraw)renderRows();const t=timeline();$('timeline').max=t.total;$('script').value=[introLine(),...rows.flatMap((r,i)=>[questionLine(i),'[Wait '+$('think').value+' seconds]',answerLine(i),'[Pause '+$('reveal').value+' seconds]']),outroLine()].join('\n\n');$('caption').value=($('title').value||'Quiz time')+'! How many out of '+rows.length+' did you get? Comment your score. #quiz #trivia #generalknowledge #chipinquizzes'+(musicAttribution()?'\n\n'+musicAttribution():'');$('audioStatus').textContent=guidedValid()?'Guided recording saved · '+t.total.toFixed(1)+'s · questions and answers synced.':whole?.cues?'Recording is out of date. Record again or remove it before exporting.':whole?'Legacy voiceover · not individually timed. Record again for automatic synchronisation.':'No guided recording yet.';$('recordReview').disabled=!whole&&!rows.some(r=>r.audio);$('clearAll').disabled=!whole&&!rows.some(r=>r.audio);pos=Math.min(pos,t.total);paint(pos);updateClock()}
