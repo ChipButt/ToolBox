@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V15 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V16 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V15</small></h1><div class="layout"><div>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V16</small></h1><div class="layout"><div>
 <section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Style<select id="style"><option value="gold">Chip In · Navy &amp; gold</option><option value="detective">Graphite &amp; gold</option><option value="chalk">Deep teal &amp; gold</option><option value="christmas">Festive green &amp; gold</option><option value="pop">Royal blue &amp; gold</option></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
@@ -86,7 +86,8 @@ const REVEAL_PANEL={x:SAFE.x,y:951,w:SAFE.w,h:198};
 const mix=(a,b,t)=>a+(b-a)*t,clamp01=t=>Math.max(0,Math.min(1,t));
 const smooth=t=>{t=clamp01(t);return t*t*(3-2*t)};
 const spring=t=>{t=clamp01(t);const end=1-Math.exp(-7.5)*Math.cos(10.5);return (1-Math.exp(-7.5*t)*Math.cos(10.5*t))/end};
-const typeFamily='"Arial Black",Arial,sans-serif';
+const typeFamily='"Arial Black",Impact,Arial,sans-serif';
+const comic={ink:'#10204a',cream:'#fffaf0',yellow:'#ffda35',pink:'#ff7e99',blue:'#174ed5'};
 function answerSlot(i,total=rows.length){
  const cols=total>10?3:total===1?1:2,gap=cols===3?24:44,colW=(SAFE.w-gap*(cols-1))/cols,rowCount=Math.ceil(Math.max(1,total)/cols),rowH=Math.min(107,390/rowCount),boardTop=1290;
  const row=Math.floor(i/cols),col=i%cols,inRow=Math.min(cols,total-row*cols),left=SAFE.cx-(inRow*colW+(inRow-1)*gap)/2,x=left+col*(colW+gap);
@@ -107,26 +108,33 @@ function drawBrand(){
  if(reverseLogo&&c){const scale=Math.min(390/c.w,112/c.h),w=c.w*scale,h=c.h*scale;ctx.drawImage(reverseLogo,c.x,c.y,c.w,c.h,SAFE.cx-w/2,174,w,h)}
  else {textBlock('CHIP IN',218,55,'#fff8e7',1,500,72,900)}
 }
-// Only the answer areas have panels; the logo and question stay free of boxes.
+// Cut-paper panels and offset ink shadows replace the old glassy UI.
+function comicPoly(points,color,stroke=null,width=6,c=ctx){
+ c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=color;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.lineJoin='round';c.stroke()}
+}
+function comicCard(r,color,{shadow=8,outline=6,cut=18}={}){
+ const {x,y,w,h}=r,c=Math.min(cut,w*.12,h*.2);
+ const pts=[[x+c,y],[x+w-c*.6,y+c*.16],[x+w,y+c],[x+w-c*.12,y+h-c],[x+w-c,y+h],[x+c*.5,y+h-c*.12],[x,y+h-c],[x+c*.15,y+c*.7]];
+ ctx.save();if(shadow){ctx.translate(shadow*.7,shadow);comicPoly(pts,comic.ink,comic.ink,outline);ctx.translate(-shadow*.7,-shadow)}
+ comicPoly(pts,color,comic.ink,outline);ctx.restore()
+}
 function answerPanel(r,accent,filled=true,alpha=1){
- const radius=Math.min(30,r.h*.25);ctx.save();ctx.globalAlpha*=alpha;
- if(filled){ctx.shadowColor='#00000070';ctx.shadowBlur=Math.min(24,r.h*.16);ctx.shadowOffsetY=6;
- const g=ctx.createLinearGradient(r.x,r.y,r.x+r.w,r.y+r.h);g.addColorStop(0,'#203a55');g.addColorStop(.55,'#0e2037');g.addColorStop(1,'#09172b');
- box(r.x,r.y,r.w,r.h,radius,g);ctx.shadowBlur=0;ctx.shadowOffsetY=0;box(r.x,r.y,r.w,r.h,radius,null,accent+'bd')}
- else box(r.x,r.y,r.w,r.h,radius,'#09182bcf','#b9c9dd42');
+ ctx.save();ctx.globalAlpha*=alpha;
+ comicCard(r,filled?comic.yellow:comic.cream,{shadow:Math.min(12,r.h*.1),outline:Math.min(7,r.h*.08),cut:Math.min(20,r.h*.19)});
  ctx.restore()
 }
+
 function boardRect(slot){return {x:slot.x,y:slot.y+5,w:slot.w,h:slot.h-10}}
 function boardFont(){return rows.length>10?32:39}
 function drawBoardEntry(i,slot,accent,state){
  const r=boardRect(slot);answerPanel(r,accent,state==='filled');
- ctx.save();ctx.textBaseline='middle';ctx.textAlign='left';ctx.fillStyle=accent;ctx.font='900 '+(rows.length>10?23:29)+'px Arial,sans-serif';ctx.fillText(String(i+1).padStart(2,'0'),slot.numberX+9,slot.cy);
- if(state==='filled'){const a=fitEditorial(rows[i].answer,boardFont(),slot.answerW-8,r.h-8,3,800);ctx.fillStyle='#ffffff';ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';a.lines.forEach((line,j)=>ctx.fillText(line,slot.answerCx,slot.cy+(j-(a.lines.length-1)/2)*a.size*1.13,slot.answerW-8))}
- else if(state==='empty'){ctx.fillStyle='#b9c9dd';ctx.font='700 '+(rows.length>10?24:30)+'px Arial,sans-serif';ctx.textAlign='center';ctx.fillText('?',slot.answerCx,slot.cy)}
+ ctx.save();ctx.textBaseline='middle';ctx.textAlign='left';ctx.fillStyle=comic.ink;ctx.font='900 '+(rows.length>10?23:29)+'px Arial,sans-serif';ctx.fillText(String(i+1).padStart(2,'0'),slot.numberX+9,slot.cy);
+ if(state==='filled'){const a=fitEditorial(rows[i].answer,boardFont(),slot.answerW-8,r.h-8,3,800);ctx.fillStyle=comic.ink;ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';a.lines.forEach((line,j)=>ctx.fillText(line,slot.answerCx,slot.cy+(j-(a.lines.length-1)/2)*a.size*1.13,slot.answerW-8))}
+ else if(state==='empty'){ctx.fillStyle='#7887a3';ctx.font='700 '+(rows.length>10?24:30)+'px Arial,sans-serif';ctx.textAlign='center';ctx.fillText('?',slot.answerCx,slot.cy)}
  ctx.restore()
 }
 function answerHistory(e,accent,time){
- if(!rows.length)return;textBlock('ANSWERS SO FAR',1236,29,'#ffffff',1,SAFE.w,42,850);
+ if(!rows.length)return;comicLetter('ANSWERS SO FAR',SAFE.cx,1235,34,SAFE.w-50,comic.cream,comic.ink,-.025,4);
  for(let i=0;i<rows.length;i++){
   const slot=answerSlot(i),state=answerBoardState(e,time,i),moving=e.type==='answer'&&e.i===i&&transferProgress(e,time)>0&&transferProgress(e,time)<1;
   // Leave the destination as a quiet placeholder until the moving panel lands.
@@ -141,88 +149,116 @@ function transferRect(i,p){
 function movingAnswer(e,accent,time){
  const p=transferProgress(e,time),r=transferRect(e.i,p);if(p>=1)return;
  answerPanel(r,accent,true);
- const a=fitEditorial(e.r.answer,r.size,r.width,r.height,3,800);ctx.save();ctx.shadowColor='#00000055';ctx.shadowBlur=8;ctx.fillStyle='#ffffff';ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,j)=>ctx.fillText(line,r.cx,r.cy+(j-(a.lines.length-1)/2)*a.size*1.13,r.width));
- if(p>.65){const slot=answerSlot(e.i);ctx.globalAlpha=smooth((p-.65)/.35);ctx.fillStyle=accent;ctx.textAlign='left';ctx.font='900 '+(rows.length>10?23:29)+'px Arial,sans-serif';ctx.fillText(String(e.i+1).padStart(2,'0'),r.x+(slot.numberX-slot.x)+9,r.cy)}
+ const a=fitEditorial(e.r.answer,r.size,r.width,r.height,3,800);ctx.save();ctx.fillStyle=comic.ink;ctx.font='800 '+a.size+'px '+typeFamily;ctx.textAlign='center';ctx.textBaseline='middle';a.lines.forEach((line,j)=>ctx.fillText(line,r.cx,r.cy+(j-(a.lines.length-1)/2)*a.size*1.13,r.width));
+ if(p>.65){const slot=answerSlot(e.i);ctx.globalAlpha=smooth((p-.65)/.35);ctx.fillStyle=comic.ink;ctx.textAlign='left';ctx.font='900 '+(rows.length>10?23:29)+'px Arial,sans-serif';ctx.fillText(String(e.i+1).padStart(2,'0'),r.x+(slot.numberX-slot.x)+9,r.cy)}
  ctx.restore()
 }
 
-// Cache the painted background by palette; animate the highlights independently.
+// Shared comic-print background. Cache the static print layer, and move only the
+// opening's graphic accents. Main quiz background never moves.
 const backdrops=new Map();
-function buildBackdrop(bg,bg2,accent){
- const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
- const g=x.createLinearGradient(80,0,960,H);g.addColorStop(0,bg);g.addColorStop(.48,bg2);g.addColorStop(1,'#060f21');x.fillStyle=g;x.fillRect(0,0,W,H);
- // Broad folds and off-canvas colour ribbons create an asymmetric, layered backdrop.
- function ribbon(fill,points){x.beginPath();x.moveTo(...points[0]);for(const p of points.slice(1)){if(p.length===6)x.bezierCurveTo(...p);else x.lineTo(...p)}x.closePath();x.fillStyle=fill;x.fill()}
- const a=x.createLinearGradient(0,0,1080,1300);a.addColorStop(0,accent+'f0');a.addColorStop(.27,accent+'74');a.addColorStop(.6,accent+'16');a.addColorStop(1,accent+'00');
- ribbon(a,[[-240,0],[300,-150,1180,-60,1190,330],[1040,470,1020,240,744,188],[300,105,70,420,-130,720],[-240,720]]);
- const b=x.createLinearGradient(0,200,920,1800);b.addColorStop(0,bg2+'00');b.addColorStop(.4,'#b6d6ff2b');b.addColorStop(.75,'#ffffff0d');b.addColorStop(1,bg2+'12');
- ribbon(b,[[-130,200],[360,40,390,470,1050,220],[1350,160,1300,390,1200,620],[660,920,300,500,-130,1010],[-130,200]]);
- const d=x.createLinearGradient(0,1100,1080,1920);d.addColorStop(0,accent+'00');d.addColorStop(.4,accent+'1c');d.addColorStop(1,accent+'ac');
- ribbon(d,[[1190,680],[750,1160,1220,1240,910,1510],[690,1730,160,1660,-180,1940],[1190,1940]]);
- // Darken the reading area continuously, never with a rectangular card.
- const shade=x.createRadialGradient(540,730,170,540,730,780);shade.addColorStop(0,'#061020d9');shade.addColorStop(.58,'#061020a6');shade.addColorStop(1,'#06102000');x.fillStyle=shade;x.fillRect(0,0,W,H);
- const floor=x.createLinearGradient(0,1120,0,1790);floor.addColorStop(0,'#06102000');floor.addColorStop(.30,'#061020eb');floor.addColorStop(.75,'#061020ef');floor.addColorStop(1,'#06102055');x.fillStyle=floor;x.fillRect(0,1120,W,800);
- const edge=x.createRadialGradient(540,870,420,540,870,1110);edge.addColorStop(0,'#00000000');edge.addColorStop(1,'#00000056');x.fillStyle=edge;x.fillRect(0,0,W,H);
- // A fine seeded print grain breaks the sterile gradient without adding floating particles.
- let seed=8731;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
- for(let i=0;i<24000;i++){const px=rand()*W,py=rand()*H;x.fillStyle=i%2?'#ffffff0c':'#00000012';x.fillRect(px,py,1.3,1.3)}
+function comicColors(style){return ({
+ gold:['#2865ef','#174ed5','#0b287c'],
+ detective:['#667a95','#42546d','#24334d'],
+ chalk:['#28a7a3','#127d87','#0a485e'],
+ christmas:['#36966c','#19734d','#0b4438'],
+ pop:['#6559ef','#4339be','#25247d']
+ })[style]||['#2865ef','#174ed5','#0b287c']}
+function buildComicBackdrop(style){
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),[a,b,d]=comicColors(style);
+ const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,a);g.addColorStop(.55,b);g.addColorStop(1,d);x.fillStyle=g;x.fillRect(0,0,W,H);
+ for(let y=25;y<H;y+=22)for(let z=20;z<W;z+=22){const edge=Math.abs(z-W/2)/(W/2);if(edge>.62||y<270||y>1550){x.fillStyle='#ffffff16';x.beginPath();x.arc(z,y,1.5+edge*1.8,0,Math.PI*2);x.fill()}}
  return c
 }
-function drawBackdrop(time,bg,bg2,accent){
- const key=bg+bg2+accent;if(!backdrops.has(key))backdrops.set(key,buildBackdrop(bg,bg2,accent));ctx.drawImage(backdrops.get(key),0,0);
- ctx.save();const drift=Math.sin(time*.35)*110,light=ctx.createRadialGradient(1060+drift,420,0,1060+drift,420,460);light.addColorStop(0,accent+'24');light.addColorStop(1,accent+'00');ctx.fillStyle=light;ctx.fillRect(0,0,W,H);ctx.restore()
+function stepped(time,seed=0,fps=8){
+ const i=Math.floor(Math.max(0,time)*fps),seq=[0,.7,-.6,1,-.8,.3,-.3,.6,-1,.2,.8,-.4,0,.5,-.7,.25];
+ return seq[((i+seed)%seq.length+seq.length)%seq.length]
 }
+function stickerMotion(time,seed,x,y,draw,{distance=10,tilt=.045,scale=.026,delay=0}={}){
+ const t=Math.max(0,time-delay),j=stepped(t,seed,8),k=stepped(t,seed+5,8),l=stepped(t,seed+9,8),pop=t<.28?1+.035*stepped(t,seed+2,12):1;
+ ctx.save();ctx.translate(x+j*distance,y+k*distance);ctx.rotate(l*tilt);ctx.scale(pop*(1+j*scale),pop*(1+j*scale));ctx.translate(-x,-y);draw();ctx.restore()
+}
+function drawComicBackdrop(time,style,animate=false){
+ if(!backdrops.has(style))backdrops.set(style,buildComicBackdrop(style));ctx.drawImage(backdrops.get(style),0,0);
+ const shapes=[
+ [[[-130,60],[380,-30],[220,215],[-110,360]],'#ffffff13',70,100],
+ [[[820,0],[1100,0],[1100,420],[925,275]],'#0c2c82',980,140],
+ [[[-130,1420],[450,1660],[300,1920],[-130,1920]],'#0a256e',80,1770],
+ [[[860,1570],[1080,1460],[1080,1920],[735,1920]],comic.yellow,970,1740],
+ [[[950,1590],[1080,1540],[1080,1700]],comic.pink,1030,1610]
+ ];
+ shapes.forEach(([pts,color,x,y],i)=>{const draw=()=>comicPoly(pts,color);if(animate)stickerMotion(time,i*3,x,y,draw,{distance:16,tilt:.032,scale:.025});else draw()})
+}
+function comicSpark(x,y,r,rot,color){
+ ctx.save();ctx.translate(x,y);ctx.rotate(rot);comicPoly([[0,-r],[r*.22,-r*.22],[r,0],[r*.22,r*.22],[0,r],[-r*.22,r*.22],[-r,0],[-r*.22,-r*.22]],color);ctx.restore()
+}
+function comicLetter(str,x,y,maxSize,maxW,fill,outline=comic.ink,angle=0,shadow=0){
+ ctx.save();ctx.translate(x,y);ctx.rotate(angle);let size=maxSize;ctx.textAlign='center';ctx.textBaseline='middle';
+ for(;size>18;size--){ctx.font='900 '+size+'px '+typeFamily;if(ctx.measureText(str).width<=maxW)break}
+ ctx.lineJoin='round';ctx.lineCap='round';
+ if(shadow&&outline){ctx.fillStyle=outline;ctx.fillText(str,shadow*.45,shadow);ctx.strokeStyle=outline;ctx.lineWidth=shadow*.8;ctx.strokeText(str,shadow*.45,shadow)}
+ if(outline){ctx.strokeStyle=outline;ctx.lineWidth=Math.max(3,size*.055);ctx.strokeText(str,0,0)}
+ ctx.fillStyle=fill;ctx.fillText(str,0,0);ctx.restore()
+}
+
 function countdownState(e,time){
  const start=e.start+e.read,duration=Math.max(.001,e.end-start),elapsed=Math.max(0,time-start);
  return {counting:time>=start,remaining:Math.max(0,Math.ceil(e.end-time-1e-9)),fraction:clamp01(elapsed/duration)}
 }
 function drawCountdown(e,time,accent){
  const t=countdownState(e,time),x=REVEAL_PANEL.x+REVEAL_PANEL.w/2,y=REVEAL_PANEL.y+REVEAL_PANEL.h/2,r=72;
- ctx.save();ctx.lineWidth=12;ctx.lineCap='round';ctx.strokeStyle='#ffffff24';ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
- if(t.counting&&t.fraction>0){
-  ctx.shadowColor=accent+'55';ctx.shadowBlur=12;ctx.strokeStyle=accent;ctx.beginPath();ctx.arc(x,y,r,-Math.PI/2,-Math.PI/2+Math.PI*2*t.fraction);ctx.stroke();ctx.shadowBlur=0;
- }
- editorialText(t.counting?String(t.remaining):'?',x,y,73,accent,112,100,1,900);ctx.restore()
+ ctx.save();ctx.lineWidth=12;ctx.lineCap='round';ctx.strokeStyle='#10204a28';ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
+ if(t.counting&&t.fraction>0){ctx.strokeStyle=comic.blue;ctx.beginPath();ctx.arc(x,y,r,-Math.PI/2,-Math.PI/2+Math.PI*2*t.fraction);ctx.stroke()}
+ comicLetter(t.counting?String(t.remaining):'?',x,y,73,112,comic.ink,null);ctx.restore()
 }
-function drawOpeningChallenge(time,accent){
- const age=clamp01(time/INTRO_SECONDS),category=quizCategory().toUpperCase(),ink='#10204a',cream='#fffaf0',yellow='#ffda35',blue='#174ed5',pink='#ff7e99';
- // Kinetic print-poster opening, intentionally distinct from the quieter question layout.
- const grad=ctx.createLinearGradient(0,0,W,H);grad.addColorStop(0,'#2865ef');grad.addColorStop(.55,blue);grad.addColorStop(1,'#0b287c');ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
- function poly(points,color){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=color;ctx.fill()}
- function spark(x,y,r,rot,color){ctx.save();ctx.translate(x,y);ctx.rotate(rot);poly([[0,-r],[r*.22,-r*.22],[r,0],[r*.22,r*.22],[0,r],[-r*.22,r*.22],[-r,0],[-r*.22,-r*.22]],color);ctx.restore()}
- function lettering(str,x,y,maxSize,maxW,fill,outline=ink,angle=0,shadow=0){ctx.save();ctx.translate(x,y);ctx.rotate(angle);let size=maxSize;ctx.textAlign='center';ctx.textBaseline='middle';for(;size>18;size--){ctx.font='900 '+size+'px "Arial Black", Impact, Arial, sans-serif';if(ctx.measureText(str).width<=maxW)break}ctx.lineJoin='round';ctx.lineCap='round';if(shadow){ctx.fillStyle=outline;ctx.fillText(str,shadow*.45,shadow);ctx.strokeStyle=outline;ctx.lineWidth=shadow*.8;ctx.strokeText(str,shadow*.45,shadow)}if(outline){ctx.strokeStyle=outline;ctx.lineWidth=Math.max(3,size*.055);ctx.strokeText(str,0,0)}ctx.fillStyle=fill;ctx.fillText(str,0,0);ctx.restore()}
- for(let y=25;y<H;y+=22){for(let x=20;x<W;x+=22){const edge=Math.abs(x-W/2)/(W/2);if(edge>.64||y<270||y>1550){ctx.fillStyle='#ffffff12';ctx.beginPath();ctx.arc(x,y,1.5+edge*1.8,0,Math.PI*2);ctx.fill()}}}
- poly([[-130,60],[380,-30],[220,215],[-110,360]],'#ffffff13');poly([[820,0],[1100,0],[1100,420],[925,275]],'#0c2c82');
- poly([[-130,1420],[450,1660],[300,1920],[-130,1920]],'#0a256e');poly([[860,1570],[1080,1460],[1080,1920],[735,1920]],yellow);poly([[950,1590],[1080,1540],[1080,1700]],pink);
- const wobble=Math.sin(age*Math.PI*2)*.07;
- drawBrand();
- lettering('HOW MANY',SAFE.cx,447,92,SAFE.w-80,cream,ink,-.045,7);
- ctx.save();ctx.translate(SAFE.cx,806);ctx.rotate(-.045);const bounce=1+.028*Math.exp(-12*age)*Math.cos(12*age);ctx.scale(bounce,bounce);
+
+function drawOpeningChallenge(time,accent,style){
+ const category=quizCategory().toUpperCase(),{ink,cream,yellow,pink}=comic;
+ drawComicBackdrop(time,style,true);
+ const move=(seed,x,y,fn,opts)=>stickerMotion(time,seed,x,y,fn,opts);
+ // Full text is readable from frame one. Every foreground sticker uses its own held poses.
+ move(1,SAFE.cx,225,()=>drawBrand(),{distance:7,tilt:.025,scale:.015});
+ move(3,SAFE.cx,447,()=>comicLetter('HOW MANY',SAFE.cx,447,92,SAFE.w-80,cream,ink,-.045,7));
  const pts=[[-495,-187],[-356,-226],[-368,-290],[-146,-254],[-49,-303],[52,-258],[240,-299],[280,-242],[491,-252],[451,-130],[509,-51],[447,23],[505,107],[366,154],[395,235],[220,223],[133,270],[-12,235],[-197,281],[-223,227],[-456,251],[-426,142],[-512,77],[-459,-18],[-513,-89]];
- ctx.save();ctx.translate(13,19);poly(pts,ink);ctx.restore();poly(pts,yellow);
- const words=category.split(/\s+/);let lines=[];if(words.length<=2)lines=words;else{let line='';const target=Math.ceil(category.length/2);for(const word of words){if(line&&line.length+1+word.length>target&&lines.length<2){lines.push(line);line=word}else line=(line+' '+word).trim()}if(line)lines.push(line)}
+ move(5,SAFE.cx,806,()=>{
+  ctx.save();ctx.translate(SAFE.cx,806);ctx.rotate(-.045);ctx.save();ctx.translate(13,19);comicPoly(pts,ink);ctx.restore();comicPoly(pts,yellow);ctx.restore()
+ },{distance:9,tilt:.021,scale:.016});
+ const words=category.split(/\s+/);let lines=[];
+ if(words.length<=2)lines=words;else{let line='';const target=Math.ceil(category.length/2);for(const word of words){if(line&&line.length+1+word.length>target&&lines.length<2){lines.push(line);line=word}else line=(line+' '+word).trim()}if(line)lines.push(line)}
  const step=lines.length===1?0:lines.length===2?157:110,max=lines.length===1?165:lines.length===2?151:107;
- lines.forEach((line,i)=>lettering(line,0,(i-(lines.length-1)/2)*step,max,SAFE.w-36,ink,null,0,0));ctx.restore();
- spark(102,513,46,-.20+wobble,cream);spark(987,491,37,.18-wobble,pink);spark(98,1077,38,.24+wobble,pink);spark(966,1097,48,-.3-wobble,cream);
- lettering('?',78,771,134,100,cream,ink,-.22+wobble,5);lettering('?',1001,872,125,98,pink,ink,.20-wobble,5);
- lettering('QUIZ QUESTIONS',SAFE.cx,1164,76,SAFE.w-15,cream,ink,-.022,5);
- lettering('CAN YOU GET RIGHT?',SAFE.cx,1265,72,SAFE.w-5,cream,ink,.018,5);
- spark(265,1435,25,.1+wobble,yellow);spark(817,1401,23,.2-wobble,pink);
- ctx.save();ctx.translate(540,1455);ctx.rotate(-.08+wobble);ctx.strokeStyle=yellow;ctx.lineWidth=16;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-56,-10);ctx.lineTo(0,40);ctx.lineTo(56,-10);ctx.stroke();ctx.restore();
+ lines.forEach((line,i)=>{const y=806+(i-(lines.length-1)/2)*step;move(7+i*3,SAFE.cx,y,()=>comicLetter(line,SAFE.cx,y,max,SAFE.w-36,ink,null,-.045),{distance:7,tilt:.018,scale:.018})});
+ [[102,513,46,-.20,cream],[987,491,37,.18,pink],[98,1077,38,.24,pink],[966,1097,48,-.3,cream],[265,1435,25,.1,yellow],[817,1401,23,.2,pink]].forEach(([x,y,r,a,c],i)=>move(2+i*2,x,y,()=>comicSpark(x,y,r,a,c),{distance:13,tilt:.13,scale:.12}));
+ move(2,78,771,()=>comicLetter('?',78,771,134,100,cream,ink,-.22,5),{distance:10,tilt:.10,scale:.07});
+ move(9,1001,872,()=>comicLetter('?',1001,872,125,98,pink,ink,.20,5),{distance:10,tilt:.10,scale:.07});
+ move(4,SAFE.cx,1164,()=>comicLetter('QUIZ QUESTIONS',SAFE.cx,1164,76,SAFE.w-15,cream,ink,-.022,5),{distance:8,tilt:.02,scale:.02});
+ move(8,SAFE.cx,1265,()=>comicLetter('CAN YOU GET RIGHT?',SAFE.cx,1265,72,SAFE.w-5,cream,ink,.018,5),{distance:8,tilt:.02,scale:.02});
+ move(10,540,1455,()=>{ctx.save();ctx.translate(540,1455);ctx.rotate(-.08);ctx.strokeStyle=yellow;ctx.lineWidth=16;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-56,-10);ctx.lineTo(0,40);ctx.lineTo(56,-10);ctx.stroke();ctx.restore()},{distance:12,tilt:.08,scale:.06});
+}
+function questionCard(e,time){
+ const {ink,cream,yellow,pink}=comic;
+ const r={x:SAFE.x,y:469,w:SAFE.w,h:438},cx=SAFE.cx,cy=688;
+ // Only the question area has a low-amplitude held-pose wobble after the opening.
+ stickerMotion(time,3+e.i,cx,cy,()=>{
+  comicCard(r,cream,{shadow:13,outline:8,cut:27});
+  const a=fitEditorial(e.r.question,82,r.w-112,r.h-86,7,900);
+  ctx.save();ctx.fillStyle=ink;ctx.font='900 '+a.size+'px '+typeFamily;ctx.textAlign='center';ctx.textBaseline='middle';
+  a.lines.forEach((line,i)=>ctx.fillText(line,cx,cy+(i-(a.lines.length-1)/2)*a.size*1.13,r.w-112));ctx.restore()
+ },{distance:3.5,tilt:.007,scale:.004});
+ [[99,512,31,-.14,yellow],[986,862,29,.2,pink]].forEach(([x,y,r,a,c],i)=>stickerMotion(time,5+i*6+e.i,x,y,()=>comicSpark(x,y,r,a,c),{distance:4,tilt:.06,scale:.055}));
 }
 function paint(time){
- const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),[bg,bg2,accent]=palettes[$('style').value]||palettes.gold;
- if(e.type==='intro'){drawOpeningChallenge(time,accent);return}
- drawBackdrop(time,bg,bg2,accent);drawBrand();
+ const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),style=$('style').value||'gold',accent=comic.yellow;
+ if(e.type==='intro'){drawOpeningChallenge(time,accent,style);return}
+ drawComicBackdrop(time,style,false);drawBrand();
  if(e.type==='outro'){
-  editorialText('How many did you get?',SAFE.cx,710,103,'#ffffff',SAFE.w,360,4,900);
-  editorialText('Comment your score',SAFE.cx,1040,44,accent,SAFE.w,100,2,800);answerHistory(e,accent,time);return
+  comicCard({x:SAFE.x,y:458,w:SAFE.w,h:450},comic.yellow,{shadow:14,outline:8,cut:30});
+  const a=fitEditorial('How many did you get?',105,SAFE.w-100,360,4,900);
+  a.lines.forEach((line,i)=>comicLetter(line,SAFE.cx,681+(i-(a.lines.length-1)/2)*a.size*1.13,a.size,SAFE.w-100,comic.ink,null));
+  comicLetter('COMMENT YOUR SCORE',SAFE.cx,1033,48,SAFE.w-20,comic.cream,comic.ink,-.025,5);
+  answerHistory(e,accent,time);return
  }
- // Strong hierarchy, no boxed-in header, no progress bar or decorative rules.
- ctx.save();ctx.fillStyle=accent;ctx.font='900 31px Arial,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('QUESTION '+(e.i+1)+' OF '+rows.length,SAFE.cx,408);ctx.restore();
- const qAge=Math.max(0,time-e.start),entry=e.type==='question'?smooth(qAge/.28):1;
- ctx.save();ctx.globalAlpha=.62+.38*entry;editorialText(e.r.question,SAFE.cx,695+12*(1-entry),87,'#ffffff',SAFE.w,430,7,900);ctx.restore();
- answerHistory(e,accent,time);
+ comicLetter('QUESTION '+(e.i+1)+' OF '+rows.length,SAFE.cx,399,50,SAFE.w-40,comic.yellow,comic.ink,-.025,5);
+ questionCard(e,time);answerHistory(e,accent,time);
  if(e.type==='answer')movingAnswer(e,accent,time);
  else{answerPanel(REVEAL_PANEL,accent,false);drawCountdown(e,time,accent)}
 }
