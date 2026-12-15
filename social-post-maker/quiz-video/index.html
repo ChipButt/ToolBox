@@ -264,7 +264,7 @@ function premiumBackdrop(){
  // Sculpted metallic ribbons follow the outer edges, leaving the reading area clear.
  function sweep(f,points){x.beginPath();x.moveTo(...points[0]);for(const p of points.slice(1))p.length===6?x.bezierCurveTo(...p):x.lineTo(...p);x.closePath();x.fillStyle=f;x.fill()}
  const metal=x.createLinearGradient(680,0,1150,800);metal.addColorStop(0,'#4a3021');metal.addColorStop(.25,'#bd9158');metal.addColorStop(.43,'#ffe2a8');metal.addColorStop(.49,'#997348');metal.addColorStop(.72,'#422e21');metal.addColorStop(1,'#0c1019');
- sweep(metal,[[740,-160],[1090,-90,1270,140,1130,440],[1040,660,990,760,1140,985],[1230,780,1330,420,1300,0],[1300,-160]]);
+ x.save();x.translate(-118,0);sweep(metal,[[740,-160],[1090,-90,1270,140,1130,440],[1040,660,990,760,1140,985],[1230,780,1330,420,1300,0],[1300,-160]]);x.restore();
  const fold=x.createLinearGradient(0,1250,410,1920);fold.addColorStop(0,'#171e30');fold.addColorStop(.35,'#3b4b68');fold.addColorStop(.58,'#73849d');fold.addColorStop(.64,'#27364e');fold.addColorStop(1,'#0c1424');
  sweep(fold,[[-190,930],[210,1110,-20,1310,170,1490],[305,1620,410,1740,570,1920],[-190,2020]]);
  const lower=x.createLinearGradient(0,1460,600,1930);lower.addColorStop(0,'#30271d');lower.addColorStop(.35,'#b88c56');lower.addColorStop(.52,'#ffdda1');lower.addColorStop(.56,'#8c6540');lower.addColorStop(1,'#161927');
@@ -319,7 +319,7 @@ function premiumCountdown(e,time){
 function premiumIntro(time){
  const pulse=1+.012*Math.sin(Math.PI*clamp01(time/INTRO_SECONDS));
  // Entire hook is visible immediately; only the light and a very gentle title push move.
- const light=ctx.createRadialGradient(600+100*Math.sin(time*.8),715,30,600+100*Math.sin(time*.8),715,700);light.addColorStop(0,'#f7daa418');light.addColorStop(1,'#f7daa400');ctx.fillStyle=light;ctx.fillRect(0,280,W,1110);
+ const light=ctx.createRadialGradient(600+100*Math.sin(time*.8),715,30,600+100*Math.sin(time*.8),715,700);light.addColorStop(0,'#f7daa418');light.addColorStop(1,'#f7daa400');ctx.fillStyle=light;ctx.fillRect(0,0,W,H);
  luxuryText('How many',SAFE.cx,510,65,luxury.ivory,{family:luxury.serif,weight:400});
  ctx.save();ctx.translate(SAFE.cx,820);ctx.scale(pulse,pulse);ctx.translate(-SAFE.cx,-820);
  luxuryBlock(quizCategory().toUpperCase(),SAFE.cx,820,116,SAFE.w-14,375,{color:luxury.gold,family:luxury.serif,weight:600,maxLines:3});ctx.restore();
@@ -336,7 +336,7 @@ function paintPremium(e,time){
  }
  luxuryText('QUESTION '+String(e.i+1).padStart(2,'0')+' / '+String(rows.length).padStart(2,'0'),SAFE.cx,407,30,luxury.gold,{tracking:4,weight:500});
  // Fixed, unboxed editorial question. No shaking or moving typography.
- luxuryBlock(e.r.question,SAFE.cx,685,76,SAFE.w-32,435,{family:luxury.sans,weight:500,maxLines:7});
+ luxuryBlock(e.r.question,SAFE.cx,685,82,SAFE.w-32,435,{family:luxury.sans,weight:600,maxLines:7});
  premiumBoard(e,time);if(e.type==='answer')premiumAnswer(e,time);else premiumCountdown(e,time)
 }
 
