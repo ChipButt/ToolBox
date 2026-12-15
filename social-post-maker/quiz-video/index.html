@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V17 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V18 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V17</small></h1><div class="layout"><div>
-<section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Style<select id="style"><option value="gold">Chip In · Navy &amp; gold</option><option value="detective">Graphite &amp; gold</option><option value="chalk">Deep teal &amp; gold</option><option value="christmas">Festive green &amp; gold</option><option value="pop">Royal blue &amp; gold</option></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V18</small></h1><div class="layout"><div>
+<section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Video style<select id="style"><optgroup label="Art Attack · comic print"><option value="gold">Art Attack · Original blue &amp; yellow</option><option value="detective">Art Attack · Graphite</option><option value="chalk">Art Attack · Teal</option><option value="christmas">Art Attack · Festive green</option><option value="pop">Art Attack · Violet</option></optgroup><optgroup label="Premium · broadcast"><option value="premium">Midnight · Champagne gold</option></optgroup></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
 <section class="panel"><h2>Record &amp; publish</h2><label for="pace">Teleprompter reading speed</label><div id="paceSetting"><input id="pace" type="range" min="90" max="220" step="5" value="150"><output id="paceValue" for="pace">150 words/min</output></div><button class="primary" id="recordAll">Record Quiz</button><button id="rehearse" style="width:100%;margin-top:8px">Rehearse without recording</button><p id="audioStatus" class="voice" role="status">No guided recording yet.</p><div class="row"><button id="recordReview">Review recording</button><button id="clearAll">Remove recording</button></div><small>One continuous take. Follow the moving highlight; all speaking and waiting cues advance automatically. Adjust the reading speed or rehearse before recording.</small><details><summary>View or copy the full script</summary><label>Voiceover script<textarea id="script" readonly></textarea></label><button id="copyScript">Copy script</button></details><label>Post caption<textarea id="caption" readonly></textarea></label><button id="copyCaption">Copy caption</button></section>
@@ -253,8 +253,96 @@ function questionCard(e,time){
  ;
  [[99,512,31,-.14,yellow],[986,862,29,.2,pink]].forEach(([x,y,r,a,c],i)=>stickerMotion(time,5+i*6+e.i,x,y,()=>comicSpark(x,y,r,a,c),{distance:2,tilt:.025,scale:.02,popAmount:0}));
 }
+// Independent premium visual system. No changes to comic renderer or recording timeline.
+const luxury={ink:'#080e1d',navy:'#101b30',ivory:'#fff7e9',gold:'#efce95',bronze:'#947044',muted:'#b3bbc9',sans:'Arial, Helvetica, sans-serif',serif:'Georgia, "Times New Roman", serif'};
+let luxuryBackground=null;
+function premiumBackdrop(){
+ if(luxuryBackground)return luxuryBackground;
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const bg=x.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#08101e');bg.addColorStop(.52,'#152440');bg.addColorStop(1,'#050a12');x.fillStyle=bg;x.fillRect(0,0,W,H);
+ const spot=x.createRadialGradient(520,640,10,520,640,970);spot.addColorStop(0,'#45587564');spot.addColorStop(.46,'#203c5d25');spot.addColorStop(1,'#00000000');x.fillStyle=spot;x.fillRect(0,0,W,H);
+ // Sculpted metallic ribbons follow the outer edges, leaving the reading area clear.
+ function sweep(f,points){x.beginPath();x.moveTo(...points[0]);for(const p of points.slice(1))p.length===6?x.bezierCurveTo(...p):x.lineTo(...p);x.closePath();x.fillStyle=f;x.fill()}
+ const metal=x.createLinearGradient(680,0,1150,800);metal.addColorStop(0,'#4a3021');metal.addColorStop(.25,'#bd9158');metal.addColorStop(.43,'#ffe2a8');metal.addColorStop(.49,'#997348');metal.addColorStop(.72,'#422e21');metal.addColorStop(1,'#0c1019');
+ sweep(metal,[[740,-160],[1090,-90,1270,140,1130,440],[1040,660,990,760,1140,985],[1230,780,1330,420,1300,0],[1300,-160]]);
+ const fold=x.createLinearGradient(0,1250,410,1920);fold.addColorStop(0,'#171e30');fold.addColorStop(.35,'#3b4b68');fold.addColorStop(.58,'#73849d');fold.addColorStop(.64,'#27364e');fold.addColorStop(1,'#0c1424');
+ sweep(fold,[[-190,930],[210,1110,-20,1310,170,1490],[305,1620,410,1740,570,1920],[-190,2020]]);
+ const lower=x.createLinearGradient(0,1460,600,1930);lower.addColorStop(0,'#30271d');lower.addColorStop(.35,'#b88c56');lower.addColorStop(.52,'#ffdda1');lower.addColorStop(.56,'#8c6540');lower.addColorStop(1,'#161927');
+ sweep(lower,[[-200,1340],[90,1560,30,1700,260,1800],[380,1850,570,1900,740,1990],[-200,2020]]);
+ const veil=x.createRadialGradient(540,900,400,540,900,1030);veil.addColorStop(0,'#02060b00');veil.addColorStop(1,'#02060b80');x.fillStyle=veil;x.fillRect(0,0,W,H);
+ let seed=195;for(let i=0;i<28000;i++){seed=(seed*1664525+1013904223)>>>0;const px=seed/4294967296*W;seed=(seed*1664525+1013904223)>>>0;const py=seed/4294967296*H;x.fillStyle=i%2?'#ffffff08':'#0000000d';x.fillRect(px,py,1.4,1.4)}
+ luxuryBackground=c;return c
+}
+function luxuryText(str,x,y,size,color= luxury.ivory,opts={}){
+ const {width=SAFE.w,align='center',weight=500,family=luxury.sans,tracking=0}=opts;
+ ctx.save();ctx.font=weight+' '+size+'px '+family;ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='middle';
+ if(tracking&&align==='center'){const letters=Array.from(str),advance=letters.map(ch=>ctx.measureText(ch).width),total=advance.reduce((a,b)=>a+b,0)+tracking*(letters.length-1),scale=Math.min(1,width/Math.max(1,total));ctx.translate(x,y);ctx.scale(scale,1);ctx.textAlign='left';let p=-total/2;letters.forEach((ch,i)=>{ctx.fillText(ch,p,0);p+=advance[i]+tracking})}
+ else ctx.fillText(str,x,y,width);ctx.restore()
+}
+function luxuryBlock(str,x,y,size,width,height,{color=luxury.ivory,weight=500,family=luxury.sans,maxLines=6}={}){
+ const a=fitEditorial(str,size,width,height,maxLines,weight,family);a.lines.forEach((line,i)=>luxuryText(line,x,y+(i-(a.lines.length-1)/2)*a.size*1.15,a.size,color,{width,weight,family}));return a
+}
+function premiumPanel(r,mode='empty'){
+ const filled=mode==='filled',main=mode==='main',round=Math.min(18,r.h*.18);ctx.save();
+ const g=ctx.createLinearGradient(r.x,r.y,r.x+r.w,r.y+r.h);
+ if(filled){g.addColorStop(0,'#f7dfab');g.addColorStop(.5,'#d9b778');g.addColorStop(1,'#a77d47')}
+ else{g.addColorStop(0,'#26354c');g.addColorStop(.56,'#111c2f');g.addColorStop(1,'#0b1524')}
+ ctx.shadowColor='#00000066';ctx.shadowBlur=main?28:12;ctx.shadowOffsetY=main?9:4;box(r.x,r.y,r.w,r.h,round,g);ctx.shadowBlur=0;ctx.shadowOffsetY=0;
+ box(r.x+.8,r.y+.8,r.w-1.6,r.h-1.6,round,null,filled?'#ffebc6':main?'#b99766':'#b1c2db30');ctx.restore()
+}
+function premiumNumber(i,slot,filled){luxuryText(String(i+1).padStart(2,'0'),slot.x+20,slot.cy,rows.length>10?21:26,filled?'#62441e':luxury.gold,{align:'left',width:42,weight:600})}
+function premiumBoard(e,time){
+ if(!rows.length)return;
+ luxuryText('ANSWER REVIEW',SAFE.cx,1236,24,luxury.gold,{tracking:4,weight:500});
+ for(let i=0;i<rows.length;i++){
+  const slot=answerSlot(i),r=boardRect(slot),state=answerBoardState(e,time,i),moving=e.type==='answer'&&e.i===i&&transferProgress(e,time)>0&&transferProgress(e,time)<1,filled=state==='filled';
+  premiumPanel(r,filled?'filled':'empty');premiumNumber(i,slot,filled);
+  if(filled)luxuryBlock(rows[i].answer,slot.answerCx,slot.cy,boardFont(),slot.answerW-10,r.h-8,{color:'#171c26',weight:600,maxLines:3});
+  else if(!moving)luxuryText('—',slot.answerCx,slot.cy,rows.length>10?22:27,'#aab5c6',{weight:400});
+ }
+}
+function premiumAnswer(e,time){
+ const p=transferProgress(e,time),r=transferRect(e.i,p);if(p>=1)return;
+ const shake=revealShake(e,time);ctx.save();
+ if(shake.x||shake.y||shake.angle){ctx.translate(r.x+r.w/2+shake.x*.45,r.y+r.h/2+shake.y*.45);ctx.rotate(shake.angle*.45);ctx.translate(-r.x-r.w/2,-r.y-r.h/2)}
+ premiumPanel(r,'filled');luxuryBlock(e.r.answer,r.cx,r.cy,r.size,r.width,r.height,{color:'#171c26',weight:600,maxLines:3});
+ if(p>.65){ctx.globalAlpha=smooth((p-.65)/.35);luxuryText(String(e.i+1).padStart(2,'0'),r.x+20,r.cy,rows.length>10?21:26,'#62441e',{align:'left',width:42,weight:600})}
+ ctx.restore()
+}
+function premiumCountdown(e,time){
+ const t=countdownState(e,time),x=SAFE.cx,y=REVEAL_PANEL.y+REVEAL_PANEL.h/2,r=70;
+ premiumPanel(REVEAL_PANEL,'main');
+ ctx.save();ctx.lineWidth=8;ctx.lineCap='round';ctx.strokeStyle='#b6b7c140';ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.stroke();
+ if(t.counting&&t.fraction>0){ctx.strokeStyle=luxury.gold;ctx.beginPath();ctx.arc(x,y,r,-Math.PI/2,-Math.PI/2+2*Math.PI*t.fraction);ctx.stroke()}
+ ctx.restore();luxuryText(t.counting?String(t.remaining):'?',x,y,66,luxury.ivory,{width:112,weight:500});
+}
+function premiumIntro(time){
+ const pulse=1+.012*Math.sin(Math.PI*clamp01(time/INTRO_SECONDS));
+ // Entire hook is visible immediately; only the light and a very gentle title push move.
+ const light=ctx.createRadialGradient(600+100*Math.sin(time*.8),715,30,600+100*Math.sin(time*.8),715,700);light.addColorStop(0,'#f7daa418');light.addColorStop(1,'#f7daa400');ctx.fillStyle=light;ctx.fillRect(0,280,W,1110);
+ luxuryText('How many',SAFE.cx,510,65,luxury.ivory,{family:luxury.serif,weight:400});
+ ctx.save();ctx.translate(SAFE.cx,820);ctx.scale(pulse,pulse);ctx.translate(-SAFE.cx,-820);
+ luxuryBlock(quizCategory().toUpperCase(),SAFE.cx,820,116,SAFE.w-14,375,{color:luxury.gold,family:luxury.serif,weight:600,maxLines:3});ctx.restore();
+ luxuryBlock('quiz questions can you get right?',SAFE.cx,1120,61,SAFE.w-32,210,{family:luxury.serif,weight:400,maxLines:3});
+ luxuryText(rows.length+' QUESTIONS',SAFE.cx,1435,25,luxury.muted,{tracking:5,weight:500});
+}
+function paintPremium(e,time){
+ ctx.drawImage(premiumBackdrop(),0,0);drawBrand();
+ if(e.type==='intro'){premiumIntro(time);return}
+ if(e.type==='outro'){
+  luxuryText('THE FINAL SCORE',SAFE.cx,480,27,luxury.gold,{tracking:5});
+  luxuryBlock('How many did you get?',SAFE.cx,760,98,SAFE.w-20,360,{family:luxury.serif,weight:500,maxLines:3});
+  luxuryText('Comment your score',SAFE.cx,1060,45,luxury.gold,{weight:400});premiumBoard(e,time);return
+ }
+ luxuryText('QUESTION '+String(e.i+1).padStart(2,'0')+' / '+String(rows.length).padStart(2,'0'),SAFE.cx,407,30,luxury.gold,{tracking:4,weight:500});
+ // Fixed, unboxed editorial question. No shaking or moving typography.
+ luxuryBlock(e.r.question,SAFE.cx,685,76,SAFE.w-32,435,{family:luxury.sans,weight:500,maxLines:7});
+ premiumBoard(e,time);if(e.type==='answer')premiumAnswer(e,time);else premiumCountdown(e,time)
+}
+
 function paint(time){
  const tl=timeline(),e=tl.events.find(x=>time>=x.start&&time<x.end)||tl.events.at(-1),style=$('style').value||'gold',accent=comic.yellow;
+ if(style==='premium'){paintPremium(e,time);return}
  if(e.type==='intro'){drawOpeningChallenge(time,accent,style);return}
  drawComicBackdrop(time,style,false);drawBrand();
  if(e.type==='outro'){
