@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V18 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V19 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V18</small></h1><div class="layout"><div>
-<section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Video style<select id="style"><optgroup label="Art Attack · comic print"><option value="gold">Art Attack · Original blue &amp; yellow</option><option value="detective">Art Attack · Graphite</option><option value="chalk">Art Attack · Teal</option><option value="christmas">Art Attack · Festive green</option><option value="pop">Art Attack · Violet</option></optgroup><optgroup label="Premium · broadcast"><option value="premium">Midnight · Champagne gold</option></optgroup></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="7"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="2" max="15" value="3"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V19</small></h1><div class="layout"><div>
+<section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Video style<select id="style"><optgroup label="Art Attack · comic print"><option value="gold">Art Attack · Original blue &amp; yellow</option><option value="detective">Art Attack · Graphite</option><option value="chalk">Art Attack · Teal</option><option value="christmas">Art Attack · Festive green</option><option value="pop">Art Attack · Violet</option></optgroup><optgroup label="Premium · broadcast"><option value="premium">Midnight · Champagne gold</option></optgroup></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="5"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="1" max="15" value="2"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
 <section class="panel"><h2>Record &amp; publish</h2><label for="pace">Teleprompter reading speed</label><div id="paceSetting"><input id="pace" type="range" min="90" max="220" step="5" value="150"><output id="paceValue" for="pace">150 words/min</output></div><button class="primary" id="recordAll">Record Quiz</button><button id="rehearse" style="width:100%;margin-top:8px">Rehearse without recording</button><p id="audioStatus" class="voice" role="status">No guided recording yet.</p><div class="row"><button id="recordReview">Review recording</button><button id="clearAll">Remove recording</button></div><small>One continuous take. Follow the moving highlight; all speaking and waiting cues advance automatically. Adjust the reading speed or rehearse before recording.</small><details><summary>View or copy the full script</summary><label>Voiceover script<textarea id="script" readonly></textarea></label><button id="copyScript">Copy script</button></details><label>Post caption<textarea id="caption" readonly></textarea></label><button id="copyCaption">Copy caption</button></section>
@@ -39,7 +39,7 @@ function fresh(r){return {id:uid(),question:r.question,answer:r.answer,sourceKey
 function generate(){const n=number($('count').value,1,15,5),locked=rows.filter(r=>r.locked),exclude=new Set(locked.map(r=>r.sourceKey||key(r))),pool=shuffle(candidates(exclude));if(pool.length<Math.max(0,n-locked.length)){status('Only '+pool.length+' unused matching questions. Broaden your search.');return}const next=Array(Math.max(n,locked.length)).fill(null);for(const r of locked){let i=rows.indexOf(r);if(i>=next.length||next[i])i=next.findIndex(x=>x===null);next[i]=r}let p=0;rows=next.map(r=>r||fresh(pool[p++]));whole=null;draftId=null;listDrafts();changed(true);status('Quiz generated. Review the questions before exporting.')}
 function swap(i){const pool=candidates(new Set(rows.map(r=>r.sourceKey||key(r))));if(!pool.length){status('No unused matching replacements.');return}rows[i]=fresh(pool[Math.floor(Math.random()*pool.length)]);whole=null;changed(true)}
 function renderRows(){const el=$('questions');el.replaceChildren();rows.forEach((r,i)=>{const node=document.createElement('div');node.className='question';node.innerHTML='<div class="row"><strong>Question '+(i+1)+'</strong><label class="lock"><input type="checkbox" data-lock '+(r.locked?'checked':'')+'>Lock</label><button data-action="swap">Swap</button><button data-action="up" aria-label="Move up">↑</button><button data-action="down" aria-label="Move down">↓</button><button data-action="remove">Remove</button></div><label>Question<textarea data-q></textarea></label><label>Answer<input data-a></label>'+(r.audio?'<span class="voice">Legacy question recording · '+r.duration.toFixed(1)+'s <button data-action="clear">Remove</button></span>':'');node.querySelector('[data-q]').value=r.question;node.querySelector('[data-a]').value=r.answer;node.querySelector('[data-lock]').onchange=e=>r.locked=e.target.checked;for(const [sel,prop] of [['[data-q]','question'],['[data-a]','answer']])node.querySelector(sel).oninput=e=>{r[prop]=e.target.value;changed(false)};node.querySelectorAll('[data-action]').forEach(b=>{const a=b.dataset.action;b.disabled=(r.locked&&['swap','remove'].includes(a))||(a==='up'&&i===0)||(a==='down'&&i===rows.length-1);b.onclick=()=>{if(a==='swap')swap(i);if(a==='remove'){rows.splice(i,1);changed(true)}if(a==='up'||a==='down'){const j=i+(a==='up'?-1:1);[rows[i],rows[j]]=[rows[j],rows[i]];changed(true)}if(a==='clear'){r.audio=null;r.duration=0;changed(true)}}});el.append(node)})}
-const signature=()=>JSON.stringify([$('title').value,number($('think').value,3,30,7),rows.map(r=>[r.question,r.answer])]);
+const signature=()=>JSON.stringify([$('title').value,number($('think').value,3,30,5),rows.map(r=>[r.question,r.answer])]);
 const guidedValid=()=>Boolean(whole?.cues&&whole.signature===signature());
 const INTRO_SECONDS=2;
 const quizCategory=()=>($('title').value.trim().replace(/\s+quiz\s*$/i,'')||'General Knowledge');
@@ -55,7 +55,7 @@ function timedWords(text,wpm){
  return {items,duration:t}
 }
 function makePromptPlan(wpm=number($('pace').value,90,220,150)){
- let t=0;const cues=[],prompts=[],think=number($('think').value,3,30,7),hold=number($('reveal').value,2,15,3);
+ let t=0;const cues=[],prompts=[],think=number($('think').value,3,30,5),hold=number($('reveal').value,1,15,2);
  function spoken(type,text,i){const a=timedWords(text,wpm),start=t;t+=a.duration;const p={type,text,i,start,end:t,words:a.items};prompts.push(p);return p}
  const intro={type:'intro',text:'[Opening challenge — wait 2 seconds]',start:0,end:INTRO_SECONDS,words:[],silent:true};prompts.push(intro);cues.push({type:'intro',start:0,end:INTRO_SECONDS,silent:true});t=INTRO_SECONDS;
  rows.forEach((r,i)=>{const q=spoken('question',questionLine(i),i);const start=t;t+=think;prompts.push({type:'count',i,text:'[Wait '+think+' seconds]',start,end:t,words:[]});cues.push({type:'question',i,start:q.start,end:t,read:q.end-q.start,think});const a=spoken('answer',answerLine(i),i),pauseStart=t;t+=hold;prompts.push({type:'hold',i,text:'[Pause '+hold+' seconds]',start:pauseStart,end:t,words:[]});cues.push({type:'answer',i,start:a.start,end:t,read:a.end-a.start,hold})});
@@ -65,11 +65,11 @@ function makePromptPlan(wpm=number($('pace').value,90,220,150)){
 function timeline(){
  if(guidedValid()){
   // Keep original microphone offsets when changing the silent hold, including older V3/V4 takes.
-  let t=0;const hold=number($('reveal').value,2,15,3);
+  let t=0;const hold=number($('reveal').value,1,15,2);
   const events=whole.cues.map(c=>{const read=c.type==='answer'?(c.read??(c.end-c.start)):c.read,duration=c.type==='intro'?INTRO_SECONDS:c.type==='answer'?read+hold:c.end-c.start;const e={...c,sourceStart:c.start,start:t,end:t+duration,...(c.type==='answer'?{read,hold}:{}),...(Number.isInteger(c.i)?{r:rows[c.i]}:{})};t=e.end;return e});return {events,total:t}
  }
  if(!whole&&!rows.some(r=>r.audio)){const plan=makePromptPlan();return {events:plan.cues.map(c=>({...c,...(Number.isInteger(c.i)?{r:rows[c.i]}:{})})),total:plan.total}}
- let t=INTRO_SECONDS;const events=[{start:0,end:t,type:'intro',silent:true}],c=cfg(),think=number(c.think,3,30,7),reveal=number(c.reveal,2,15,3);
+ let t=INTRO_SECONDS;const events=[{start:0,end:t,type:'intro',silent:true}],c=cfg(),think=number(c.think,3,30,5),reveal=number(c.reveal,1,15,2);
  rows.forEach((r,i)=>{const read=r.audio?Math.max(.1,r.duration):estimate(questionLine(i),2.4);events.push({start:t,end:t+read+think,type:'question',r,i,read,think});t+=read+think;events.push({start:t,end:t+reveal,type:'answer',r,i});t+=reveal});
  if(whole&&!whole.cues&&rows.length&&INTRO_SECONDS+whole.duration>t){t=INTRO_SECONDS+whole.duration;events[events.length-1].end=t}
  events.push({start:t,end:t+3,type:'outro'});return {events,total:t+3}
@@ -254,13 +254,13 @@ function questionCard(e,time){
  [[99,512,31,-.14,yellow],[986,862,29,.2,pink]].forEach(([x,y,r,a,c],i)=>stickerMotion(time,5+i*6+e.i,x,y,()=>comicSpark(x,y,r,a,c),{distance:2,tilt:.025,scale:.02,popAmount:0}));
 }
 // Independent premium visual system. No changes to comic renderer or recording timeline.
-const luxury={ink:'#080e1d',navy:'#101b30',ivory:'#fff7e9',gold:'#efce95',bronze:'#947044',muted:'#b3bbc9',sans:'Arial, Helvetica, sans-serif',serif:'Georgia, "Times New Roman", serif'};
+const luxury={ink:'#080e1d',navy:'#101b30',ivory:'#fff7e9',gold:'#efce95',bronze:'#947044',muted:'#b3bbc9',sans:'Arial, Helvetica, sans-serif',serif:'Georgia, "Times New Roman", serif',display:'"Arial Black", "Arial Narrow", Arial, sans-serif'};
 let luxuryBackground=null;
 function premiumBackdrop(){
  if(luxuryBackground)return luxuryBackground;
  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
- const bg=x.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#08101e');bg.addColorStop(.52,'#152440');bg.addColorStop(1,'#050a12');x.fillStyle=bg;x.fillRect(0,0,W,H);
- const spot=x.createRadialGradient(520,640,10,520,640,970);spot.addColorStop(0,'#45587564');spot.addColorStop(.46,'#203c5d25');spot.addColorStop(1,'#00000000');x.fillStyle=spot;x.fillRect(0,0,W,H);
+ const bg=x.createLinearGradient(0,0,W,H);bg.addColorStop(0,'#050e23');bg.addColorStop(.52,'#182c53');bg.addColorStop(1,'#050a15');x.fillStyle=bg;x.fillRect(0,0,W,H);
+ const spot=x.createRadialGradient(520,640,10,520,640,970);spot.addColorStop(0,'#466fb888');spot.addColorStop(.46,'#24467635');spot.addColorStop(1,'#00000000');x.fillStyle=spot;x.fillRect(0,0,W,H);
  // Sculpted metallic ribbons follow the outer edges, leaving the reading area clear.
  function sweep(f,points){x.beginPath();x.moveTo(...points[0]);for(const p of points.slice(1))p.length===6?x.bezierCurveTo(...p):x.lineTo(...p);x.closePath();x.fillStyle=f;x.fill()}
  const metal=x.createLinearGradient(680,0,1150,800);metal.addColorStop(0,'#4a3021');metal.addColorStop(.25,'#bd9158');metal.addColorStop(.43,'#ffe2a8');metal.addColorStop(.49,'#997348');metal.addColorStop(.72,'#422e21');metal.addColorStop(1,'#0c1019');
@@ -285,7 +285,7 @@ function luxuryBlock(str,x,y,size,width,height,{color=luxury.ivory,weight=500,fa
 function premiumPanel(r,mode='empty'){
  const filled=mode==='filled',main=mode==='main',round=Math.min(18,r.h*.18);ctx.save();
  const g=ctx.createLinearGradient(r.x,r.y,r.x+r.w,r.y+r.h);
- if(filled){g.addColorStop(0,'#f7dfab');g.addColorStop(.5,'#d9b778');g.addColorStop(1,'#a77d47')}
+ if(filled){g.addColorStop(0,'#fff1ce');g.addColorStop(.48,'#f0d18e');g.addColorStop(1,'#bd8a48')}
  else{g.addColorStop(0,'#26354c');g.addColorStop(.56,'#111c2f');g.addColorStop(1,'#0b1524')}
  ctx.shadowColor='#00000066';ctx.shadowBlur=main?28:12;ctx.shadowOffsetY=main?9:4;box(r.x,r.y,r.w,r.h,round,g);ctx.shadowBlur=0;ctx.shadowOffsetY=0;
  box(r.x+.8,r.y+.8,r.w-1.6,r.h-1.6,round,null,filled?'#ffebc6':main?'#b99766':'#b1c2db30');ctx.restore()
@@ -301,42 +301,77 @@ function premiumBoard(e,time){
   else if(!moving)luxuryText('—',slot.answerCx,slot.cy,rows.length>10?22:27,'#aab5c6',{weight:400});
  }
 }
+// Broadcast-style kinetic lighting, with fixed, readable question typography.
+function premiumGlow(x,y,rx,ry,color,opacity=1){
+ ctx.save();ctx.translate(x,y);ctx.scale(rx,ry);ctx.globalAlpha*=opacity;const g=ctx.createRadialGradient(0,0,0,0,0,1);g.addColorStop(0,color);g.addColorStop(.45,color.slice(0,7)+'23');g.addColorStop(1,color.slice(0,7)+'00');ctx.fillStyle=g;ctx.fillRect(-1,-1,2,2);ctx.restore()
+}
+function premiumOrbit(x,y,r,time,{opacity=1,weight=3}={}){
+ ctx.save();ctx.translate(x,y);ctx.globalAlpha*=opacity;ctx.lineWidth=weight;ctx.lineCap='round';ctx.strokeStyle='#e8c17d35';ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.stroke();
+ for(let i=0;i<3;i++){const a=time*.65+i*Math.PI*2/3;ctx.strokeStyle=i===1?'#9abaff80':'#f3ce8aaa';ctx.beginPath();ctx.arc(0,0,r,a,a+.66);ctx.stroke()}ctx.restore()
+}
+function premiumStage(time,intro=false){
+ const speed=intro?1.45:.27,shift=Math.sin(time*speed)*88;
+ premiumGlow(125+shift,530,290,690,'#6e9eff60',intro?.95:.42);
+ premiumGlow(940-shift,760,310,710,'#ffc46d55',intro?.9:.32);
+ if(intro){premiumOrbit(SAFE.cx,815,466,time,{opacity:.74,weight:4});premiumOrbit(SAFE.cx,815,494,-time*.74,{opacity:.42,weight:2})}
+ else{
+  ctx.save();ctx.strokeStyle='#9bbcf640';ctx.lineWidth=3;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(85,525);ctx.quadraticCurveTo(55+shift*.06,690,85,850);ctx.stroke();ctx.beginPath();ctx.moveTo(995,525);ctx.quadraticCurveTo(1025-shift*.06,690,995,850);ctx.stroke();ctx.restore()
+ }
+}
+function premiumShine(r,age){
+ if(age<0||age>.8)return;
+ const t=smooth(age/.8),center=r.x-r.w*.55+r.w*2.05*t,g=ctx.createLinearGradient(center-r.w*.23,r.y,center+r.w*.23,r.y+r.h);
+ g.addColorStop(0,'#ffffff00');g.addColorStop(.48,'#ffffff48');g.addColorStop(.55,'#ffffff85');g.addColorStop(1,'#ffffff00');
+ ctx.save();box(r.x,r.y,r.w,r.h,Math.min(18,r.h*.18),null,null);ctx.clip();ctx.fillStyle=g;ctx.fillRect(r.x,r.y,r.w,r.h);ctx.restore()
+}
 function premiumAnswer(e,time){
  const p=transferProgress(e,time),r=transferRect(e.i,p);if(p>=1)return;
+ const age=Math.max(0,time-e.start),impact=Math.max(0,1-age/.62);
+ if(impact>0&&p===0){premiumGlow(r.cx,r.cy,r.w*.8,r.h*1.15,'#ffcd765c',impact);ctx.save();ctx.globalAlpha*=impact*.68;const pad=8+24*(1-impact);box(r.x-pad,r.y-pad,r.w+2*pad,r.h+2*pad,24,null,'#ffe2a2');ctx.restore()}
  const shake=revealShake(e,time);ctx.save();
- if(shake.x||shake.y||shake.angle){ctx.translate(r.x+r.w/2+shake.x*.45,r.y+r.h/2+shake.y*.45);ctx.rotate(shake.angle*.45);ctx.translate(-r.x-r.w/2,-r.y-r.h/2)}
- premiumPanel(r,'filled');luxuryBlock(e.r.answer,r.cx,r.cy,r.size,r.width,r.height,{color:'#171c26',weight:600,maxLines:3});
+ if(shake.x||shake.y||shake.angle){ctx.translate(r.x+r.w/2+shake.x*.75,r.y+r.h/2+shake.y*.75);ctx.rotate(shake.angle*.65);ctx.translate(-r.x-r.w/2,-r.y-r.h/2)}
+ premiumPanel(r,'filled');if(p===0)premiumShine(r,age);
+ luxuryBlock(e.r.answer,r.cx,r.cy,r.size,r.width,r.height,{color:'#121a2c',weight:700,maxLines:3});
  if(p>.65){ctx.globalAlpha=smooth((p-.65)/.35);luxuryText(String(e.i+1).padStart(2,'0'),r.x+20,r.cy,rows.length>10?21:26,'#62441e',{align:'left',width:42,weight:600})}
  ctx.restore()
 }
 function premiumCountdown(e,time){
- const t=countdownState(e,time),x=SAFE.cx,y=REVEAL_PANEL.y+REVEAL_PANEL.h/2,r=70;
+ const t=countdownState(e,time),x=SAFE.cx,y=REVEAL_PANEL.y+REVEAL_PANEL.h/2,r=72;
  premiumPanel(REVEAL_PANEL,'main');
- ctx.save();ctx.lineWidth=8;ctx.lineCap='round';ctx.strokeStyle='#b6b7c140';ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.stroke();
- if(t.counting&&t.fraction>0){ctx.strokeStyle=luxury.gold;ctx.beginPath();ctx.arc(x,y,r,-Math.PI/2,-Math.PI/2+2*Math.PI*t.fraction);ctx.stroke()}
- ctx.restore();luxuryText(t.counting?String(t.remaining):'?',x,y,66,luxury.ivory,{width:112,weight:500});
+ const urgent=t.counting&&t.remaining<=3,elapsed=Math.max(0,time-e.start-e.read),beat=t.counting?Math.exp(-8*(elapsed%1)):0;
+ ctx.save();ctx.lineWidth=11;ctx.lineCap='round';ctx.strokeStyle='#b6b7c140';ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.stroke();
+ if(t.counting&&t.fraction>0){ctx.strokeStyle=urgent?'#fff0b8':'#e8bc76';ctx.shadowColor='#ffcf73';ctx.shadowBlur=7+beat*12;ctx.beginPath();ctx.arc(x,y,r,-Math.PI/2,-Math.PI/2+2*Math.PI*t.fraction);ctx.stroke()}
+ ctx.restore();luxuryText(t.counting?String(t.remaining):'?',x,y,70,luxury.ivory,{width:112,weight:700});
+ luxuryText(t.counting?'TIME':'READY',REVEAL_PANEL.x+125,y,23,luxury.gold,{tracking:3,weight:600,width:190});
+ luxuryText(t.counting?'TO ANSWER':'TO PLAY',REVEAL_PANEL.x+REVEAL_PANEL.w-125,y,23,luxury.gold,{tracking:2,weight:600,width:190})
+}
+function premiumGoldTitle(str,x,y,size,width,height,time){
+ const a=fitEditorial(str,size,width,height,3,900,luxury.display),shine=clamp01(time/INTRO_SECONDS),g=ctx.createLinearGradient(x-width*.65+shine*width*.45,y-height*.5,x+width*.35+shine*width*.45,y+height*.5);
+ g.addColorStop(0,'#a87336');g.addColorStop(.24,'#edc177');g.addColorStop(.46,'#fff2c9');g.addColorStop(.57,'#f4ce82');g.addColorStop(.83,'#c18e4c');g.addColorStop(1,'#fff1c5');
+ ctx.save();ctx.font='900 '+a.size+'px '+luxury.display;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';
+ a.lines.forEach((line,i)=>{const ly=y+(i-(a.lines.length-1)/2)*a.size*1.03;ctx.fillStyle='#050b1a';ctx.fillText(line,x+4,ly+10,width);ctx.strokeStyle='#080f22';ctx.lineWidth=5;ctx.strokeText(line,x,ly,width);ctx.fillStyle=g;ctx.fillText(line,x,ly,width)});ctx.restore()
 }
 function premiumIntro(time){
- const pulse=1+.012*Math.sin(Math.PI*clamp01(time/INTRO_SECONDS));
- // Entire hook is visible immediately; only the light and a very gentle title push move.
- const light=ctx.createRadialGradient(600+100*Math.sin(time*.8),715,30,600+100*Math.sin(time*.8),715,700);light.addColorStop(0,'#f7daa418');light.addColorStop(1,'#f7daa400');ctx.fillStyle=light;ctx.fillRect(0,0,W,H);
- luxuryText('How many',SAFE.cx,510,65,luxury.ivory,{family:luxury.serif,weight:400});
- ctx.save();ctx.translate(SAFE.cx,820);ctx.scale(pulse,pulse);ctx.translate(-SAFE.cx,-820);
- luxuryBlock(quizCategory().toUpperCase(),SAFE.cx,820,116,SAFE.w-14,375,{color:luxury.gold,family:luxury.serif,weight:600,maxLines:3});ctx.restore();
- luxuryBlock('quiz questions can you get right?',SAFE.cx,1120,61,SAFE.w-32,210,{family:luxury.serif,weight:400,maxLines:3});
- luxuryText(rows.length+' QUESTIONS',SAFE.cx,1435,25,luxury.muted,{tracking:5,weight:500});
+ const age=clamp01(time/INTRO_SECONDS),push=1+.055*Math.exp(-8*age)*Math.cos(7*age);
+ premiumStage(time,true);
+ luxuryText('How many',SAFE.cx,482,76,luxury.ivory,{weight:700});
+ ctx.save();ctx.translate(SAFE.cx,810);ctx.scale(push,push);ctx.translate(-SAFE.cx,-810);
+ premiumGoldTitle(quizCategory().toUpperCase(),SAFE.cx,810,146,SAFE.w-34,382,time);ctx.restore();
+ luxuryBlock('quiz questions can you get right?',SAFE.cx,1125,68,SAFE.w-30,220,{weight:700,maxLines:3});
+ luxuryText(rows.length+' QUESTIONS',SAFE.cx,1425,31,luxury.gold,{tracking:5,weight:600});
+ const x=SAFE.cx,y=1500;ctx.save();ctx.strokeStyle=luxury.gold;ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x-22,y-8);ctx.lineTo(x,y+10);ctx.lineTo(x+22,y-8);ctx.stroke();ctx.restore()
 }
 function paintPremium(e,time){
- ctx.drawImage(premiumBackdrop(),0,0);drawBrand();
- if(e.type==='intro'){premiumIntro(time);return}
+ ctx.drawImage(premiumBackdrop(),0,0);
+ if(e.type==='intro'){premiumIntro(time);drawBrand();return}
+ premiumStage(time,false);drawBrand();
  if(e.type==='outro'){
   luxuryText('THE FINAL SCORE',SAFE.cx,480,27,luxury.gold,{tracking:5});
-  luxuryBlock('How many did you get?',SAFE.cx,760,98,SAFE.w-20,360,{family:luxury.serif,weight:500,maxLines:3});
-  luxuryText('Comment your score',SAFE.cx,1060,45,luxury.gold,{weight:400});premiumBoard(e,time);return
+  luxuryBlock('How many did you get?',SAFE.cx,760,106,SAFE.w-20,360,{family:luxury.display,weight:900,maxLines:3});
+  luxuryText('Comment your score',SAFE.cx,1060,45,luxury.gold,{weight:500});premiumBoard(e,time);return
  }
- luxuryText('QUESTION '+String(e.i+1).padStart(2,'0')+' / '+String(rows.length).padStart(2,'0'),SAFE.cx,407,30,luxury.gold,{tracking:4,weight:500});
- // Fixed, unboxed editorial question. No shaking or moving typography.
- luxuryBlock(e.r.question,SAFE.cx,685,82,SAFE.w-32,435,{family:luxury.sans,weight:600,maxLines:7});
+ luxuryText('QUESTION '+String(e.i+1).padStart(2,'0')+' / '+String(rows.length).padStart(2,'0'),SAFE.cx,407,32,luxury.gold,{tracking:4,weight:600});
+ luxuryBlock(e.r.question,SAFE.cx,685,88,SAFE.w-32,435,{family:luxury.sans,weight:700,maxLines:7});
  premiumBoard(e,time);if(e.type==='answer')premiumAnswer(e,time);else premiumCountdown(e,time)
 }
 
@@ -500,7 +535,7 @@ function getState(){return new Promise((resolve,reject)=>{const req=db.transacti
 function persist(){return new Promise((resolve,reject)=>{if(!db){reject(Error('Local draft storage unavailable.'));return}const tx=db.transaction('state','readwrite');tx.objectStore('state').put({drafts,used:[...used]},'data');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
 function listDrafts(){const sel=$('drafts');sel.replaceChildren(new Option('Saved drafts',''));drafts.forEach(d=>sel.add(new Option(d.settings.title+' · '+d.rows.length+' questions',d.id)));if(draftId)sel.value=draftId}
 async function saveDraft(){if(!rows.length){status('Add questions first.');return}draftId=draftId||uid();const data={id:draftId,settings:cfg(),rows:structuredClone(rows),whole:structuredClone(whole)};drafts=drafts.filter(d=>d.id!==draftId);drafts.unshift(data);try{await persist();listDrafts();status('Draft saved on this device.');return true}catch(e){status(e.message);return false}}
-function loadDraft(){const d=drafts.find(d=>d.id===$('drafts').value);if(!d)return;pause();draftId=d.id;rows=structuredClone(d.rows);whole=structuredClone(d.whole);fields.forEach(id=>{if(d.settings[id]!=null)$(id).value=d.settings[id];else if(id==='sfx')$(id).value='on';else if(id==='music')$(id).value='off';else if(id==='musicVolume')$(id).value='12';else if(id==='pace')$(id).value='150'});const missing=d.settings.music&&d.settings.music!=='off'&&d.settings.music!=='on'&&!selectedMusic();refreshMusicOptions(d.settings.music);setArt();pos=0;changed(true);status(missing?'Draft loaded. Its music track is missing; select another.':'Draft loaded.')}
+function loadDraft(){const d=drafts.find(d=>d.id===$('drafts').value);if(!d)return;pause();draftId=d.id;rows=structuredClone(d.rows);whole=structuredClone(d.whole);fields.forEach(id=>{if(d.settings[id]!=null)$(id).value=d.settings[id];else if(id==='sfx')$(id).value='on';else if(id==='music')$(id).value='off';else if(id==='musicVolume')$(id).value='12';else if(id==='pace')$(id).value='150';else if(id==='think')$(id).value='5';else if(id==='reveal')$(id).value='2'});const missing=d.settings.music&&d.settings.music!=='off'&&d.settings.music!=='on'&&!selectedMusic();refreshMusicOptions(d.settings.music);setArt();pos=0;changed(true);status(missing?'Draft loaded. Its music track is missing; select another.':'Draft loaded.')}
 async function batch(){const n=number($('count').value,1,15,5),exclude=new Set(drafts.flatMap(d=>d.rows.map(r=>r.sourceKey||key(r)))),pool=shuffle(candidates(exclude));if(pool.length<n*7){status('Need '+(n*7)+' unused matching questions; found '+pool.length+'.');return}for(let i=0;i<7;i++)drafts.unshift({id:uid(),settings:{...cfg(),title:($('title').value||'Quiz')+' · '+(i+1)},rows:pool.slice(i*n,(i+1)*n).map(fresh),whole:null});try{await persist();listDrafts();status('Seven non-overlapping drafts saved.')}catch(e){status(e.message)}}
 function showMatches(){const pool=candidates(new Set(rows.map(r=>r.sourceKey||key(r))));const el=$('matches');el.replaceChildren();const h=document.createElement('p');h.textContent=pool.length+' unused matches · showing up to 30';el.append(h);pool.slice(0,30).forEach(r=>{const div=document.createElement('div');div.className='match';const txt=document.createElement('span');txt.textContent=r.question+' — '+r.answer;const b=document.createElement('button');b.textContent='Add';b.onclick=()=>{rows.push(fresh(r));changed(true);showMatches()};div.append(txt,b);el.append(div)})}
 function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000)}
