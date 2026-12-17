@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V20 · Chip In ToolBox</title><style>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Quiz Video Maker V21 · Chip In ToolBox</title><style>
 :root{color-scheme:dark;--bg:#111923;--panel:#1c2936;--line:#344657;--accent:#ffc95d;--ink:#f5f5f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:18px}a{color:var(--accent)}h1{font-size:26px;margin:12px 0}h2{font-size:18px;margin:0 0 12px}small{color:#aebdcb}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:#13202b;padding:10px;min-width:0}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:not-allowed}button.primary{background:var(--accent);color:#1a2029;border-color:var(--accent)}label{display:grid;gap:5px;font-size:13px}input[type=checkbox]{accent-color:var(--accent)}textarea{resize:vertical;width:100%}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,360px);gap:14px;align-items:start}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>*{flex:1}.row button{flex:0 1 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}.question:first-child{border:0}.question .row{align-items:center}.question textarea{min-height:58px}.question input{width:100%}.question .lock{display:flex;align-items:center;gap:4px;flex:0 0 auto}.preview{position:sticky;top:12px}canvas{width:100%;height:auto;display:block;background:#081423;border-radius:9px;max-height:63vh;object-fit:contain}#status{min-height:1.5em;color:var(--accent);overflow-wrap:anywhere}progress{width:100%}#script{min-height:140px}#matches{max-height:240px;overflow:auto}.match{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}#drafts{max-width:100%}#timeline{width:100%}#caption{min-height:80px}.voice{font-size:12px;color:#bfcbd7} @media(max-width:760px){.layout{display:flex;flex-direction:column-reverse}.layout>div{width:100%}.preview{position:static}canvas{max-height:45vh}main{padding:12px}.grid{gap:8px}input,textarea,select{font-size:16px}}
 #guide{width:min(840px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #52667c;border-radius:22px;background:#101d2d;color:#fff;padding:20px;box-shadow:0 18px 90px #0009}#guide::backdrop{background:#050a12dd}#guideTop{display:flex;justify-content:space-between;align-items:center;gap:8px}#guideState{color:#ffc95d;font-weight:800;letter-spacing:.04em}#guideElapsed{font-variant-numeric:tabular-nums}#guideProgress{accent-color:#ffc95d;margin:12px 0}#guideCue{background:#1b3048;border:1px solid #405774;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}#guideCueTime{font-size:26px;color:#ffc95d;font-variant-numeric:tabular-nums}#guide[data-phase="count"] #guideCue,#guide[data-phase="hold"] #guideCue{background:#ffc95d;color:#102034}#guide[data-phase="count"] #guideCueTime,#guide[data-phase="hold"] #guideCueTime{color:#102034}#guideViewport{height:clamp(180px,48dvh,520px);overflow:hidden;position:relative;margin:14px 0;background:#0a1524;border-radius:16px;overflow-anchor:none}#guideScript{padding:20px 22px;display:grid;gap:20px;overflow-wrap:anywhere}#guideScript .prompt{color:#8293a8;font-size:clamp(23px,4.1vw,39px);font-weight:750;line-height:1.45}#guideScript .prompt.active{color:#f4f7fc}#guideScript .prompt.done{color:#617287}#guideScript .prompt .label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#9fb1c8;margin-bottom:4px}#guideScript .prompt.active .label{color:#ffc95d}#guideScript .word.spoken{color:#ffc95d}#guideScript .word.current{background:#ffc95d;color:#102034;border-radius:5px;box-shadow:0 0 0 3px #ffc95d}#guideScript .wait{border-left:4px solid #52667c;padding:8px 12px;font-size:clamp(20px,3vw,30px);font-weight:800}#guideScript .wait.active{border-color:#ffc95d;color:#ffc95d}#guideScript .wait .waitNumber{display:none}#guideScript .wait.active .waitNumber{display:inline-block;margin-left:12px;font-variant-numeric:tabular-nums}#guideNext{min-height:36px;color:#b8c8da;font-size:14px;line-height:1.4}#guideHint{margin:8px 0;color:#b8c8da}#guideCancel{margin-top:12px}#recordAll{width:100%;font-size:18px;padding:14px}#audioStatus{min-height:1.3em}#guide:not([open]){display:none}#paceSetting{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;margin:10px 0}#paceSetting input{width:100%}#paceValue{font-variant-numeric:tabular-nums;white-space:nowrap} @media(max-width:600px){#guide{padding:12px}#guideScript{padding-left:14px;padding-right:14px}}
-</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V20</small></h1><div class="layout"><div>
+</style></head><body><main><a href="../">← Social Post Maker</a><h1>Quiz Video Maker <small>V21</small></h1><div class="layout"><div>
 <section class="panel"><h2>Build a quiz</h2><div class="grid"><label>Quiz title<input id="title" value="General Knowledge"></label><label>Question count<input id="count" type="number" min="1" max="15" value="5"></label><label>Theme / search<input id="search" placeholder="Christmas, film, geography…"></label><label>Search in<select id="scope"><option value="all">Question, answer or round</option><option value="round">Round / quiz title</option><option value="question">Question only</option><option value="answer">Answer only</option></select></label><label>Answer starts with<input id="letter" maxlength="1" placeholder="Any letter"></label><label>Video style<select id="style"><optgroup label="Art Attack · comic print"><option value="gold">Art Attack · Original blue &amp; yellow</option><option value="detective">Art Attack · Graphite</option><option value="chalk">Art Attack · Teal</option><option value="christmas">Art Attack · Festive green</option><option value="pop">Art Attack · Violet</option></optgroup><optgroup label="Premium · broadcast"><option value="premium">Midnight · Champagne gold</option></optgroup></select></label><label>Thinking time (sec)<input id="think" type="number" min="3" max="30" value="5"></label><label>Pause after each answer (sec)<input id="reveal" type="number" min="1" max="15" value="2"></label><label>Background music<select id="music"><option value="off">No background music</option></select></label><label>Music volume (%)<input id="musicVolume" type="range" min="0" max="35" step="1" value="12"></label><label>Countdown &amp; reveal sounds<select id="sfx"><option value="on">On</option><option value="off">Off</option></select></label></div><p class="row"><button class="primary" id="generate" disabled>Generate quiz</button><button id="find" disabled>Search questions</button><button id="batch" disabled>Make 7 drafts</button></p><small id="source">Connecting to QuizPro question-history index…</small><div id="matches"></div></section>
 <section class="panel"><h2>Music library</h2><p class="voice">Four built-in tracks by Kevin MacLeod. Free for commercial reuse with attribution; credits are added to your post caption automatically.</p><label>Choose a soundtrack<select id="musicPicker"></select></label><p class="row"><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Browse Mixkit</a><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Browse Pixabay</a></p><div class="grid"><label>Import audio files<input id="musicImport" type="file" accept="audio/*,.mp3,.wav,.m4a,.ogg" multiple></label><label>Source / licence link (optional)<input id="musicSource" type="url" placeholder="Track or licence URL"></label></div><p class="voice" id="musicStatus" role="status">Choose a built-in track to listen, or import your own.</p><audio id="musicPreview" controls preload="none" style="width:100%" hidden></audio><p id="musicCredit" class="voice"></p><a id="musicLicenceLink" target="_blank" rel="noopener" hidden>Track source and licence</a><div class="row"><button id="musicDelete" disabled>Remove selected track</button></div></section><section class="panel"><h2>Drafts</h2><div class="row"><select id="drafts" aria-label="Saved drafts"><option value="">Saved drafts</option></select><button id="load">Load</button><button id="save">Save</button><button id="del">Delete</button></div><small>Drafts, recordings and exported-question history are stored in this browser.</small></section>
 <section class="panel"><h2>Questions</h2><div id="questions"></div><button id="add">+ Add question</button></section>
@@ -475,19 +475,69 @@ function audioTracks(tl){
  if(whole&&!whole.cues)return [{audio:whole.audio,start:INTRO_SECONDS,offset:0,duration:whole.duration}];
  return tl.events.filter(e=>e.type==='question'&&e.r.audio).map(e=>({audio:e.r.audio,start:e.start,offset:0,duration:e.read}))
 }
+// Fit the actual track to the quiz, with source position zero at the opening
+// and the original ending at the final frame. Edit only the middle at native tempo.
+function arrangeMusic(duration,target,sample){
+ const D=duration,T=target,delta=T-D;
+ if(!(D>0&&T>0))return {seams:[],cross:0,position:()=>0};
+ if(Math.abs(delta)<1e-5)return {seams:[],cross:0,position:t=>Math.min(D,Math.max(0,t))};
+ const extend=delta>0,n=extend?Math.max(1,Math.ceil(delta/(D*.55))):1,jump=delta/n;
+ // Each splice overlaps two passages. For short music, keep the repeat interval
+ // longer than the crossfade, so even many repeats cannot overlap one another.
+ const cross=Math.max(.00001,Math.min(1.15,D*.18,T*.18,extend?jump*.42:Infinity));
+ const space=extend?D-jump:T;
+ const protect=Math.max(0,Math.min(6,space*.23,(space-cross)*.3));
+ const lo=extend?jump+protect:protect,hi=extend?D-cross-protect:T-cross-protect;
+ const low=Math.max(extend?jump:0,lo),high=Math.max(low,hi);
+ // Compare level and rhythm envelopes near each prospective splice rather
+ // than blindly jumping in the middle of a loud beat.
+ function energy(t){
+  let sum=0;for(let j=0;j<20;j++){const v=sample(Math.max(0,Math.min(D-.000001,t+j*.0017)));sum+=v*v}
+  return Math.sqrt(sum/20)
+ }
+ function cost(a){
+  const b=a-jump;let mismatch=0,level=0,prevA=0,prevB=0;
+  for(let k=0;k<16;k++){
+   const z=(k+.5)*cross/16,ea=energy(a+z),eb=energy(b+z);
+   mismatch+=Math.abs(ea-eb)/(ea+eb+.025);
+   if(k)mismatch+=.6*Math.abs((ea-prevA)-(eb-prevB))/(ea+eb+prevA+prevB+.025);
+   level+=ea+eb;prevA=ea;prevB=eb;
+  }
+  return mismatch/16+.18*level/16+.12*Math.abs(a-(low+high)/2)/Math.max(.001,high-low)
+ }
+ let a=(low+high)/2,best=Infinity;
+ for(let k=0;k<=100;k++){const candidate=low+(high-low)*k/100,score=cost(candidate);if(score<best){best=score;a=candidate}}
+ const seams=Array.from({length:n},(_,k)=>({at:extend?a+k*jump:a,from:a,to:a-jump}));
+ return {seams,cross,position:t=>{
+  const i=extend?Math.min(n,Math.max(0,Math.floor((t-a)/jump)+1)):(t>=a?1:0);
+  return Math.max(0,Math.min(D,t-i*jump))
+ }};
+}
+function arrangedSample(plan,t,sample){
+ const seams=plan.seams,L=plan.cross;
+ // Binary search makes long repeat sequences cheap to render.
+ let lo=0,hi=seams.length;while(lo<hi){const m=(lo+hi)>>1;if(seams[m].at<=t)lo=m+1;else hi=m}
+ if(lo>0){const seam=seams[lo-1],z=t-seam.at;if(z<L){
+  const p=smooth(z/L),a=sample(seam.from+z),b=sample(seam.to+z);
+  // Constant-sum overlap prevents a volume spike when sections are similar.
+  return a*(1-p)+b*p
+ }}
+ return sample(plan.position(t))
+}
 function soundBed(tl,ac,music=null){
  const sfx=$('sfx').value==='on';if(!music&&!sfx)return null;
  const rate=24000,length=Math.ceil(tl.total*rate),buffer=ac.createBuffer(1,length,rate),data=buffer.getChannelData(0),TAU=2*Math.PI;
  function add(target,at,len,fn){const start=Math.round(at*rate),n=Math.min(Math.ceil(len*rate),target.length-start);for(let j=Math.max(0,-start);j<n;j++)target[start+j]+=fn(j/rate)}
  if(music){
-  const channels=Array.from({length:music.numberOfChannels},(_,i)=>music.getChannelData(i)),sr=music.sampleRate,n=music.length;
-  const fade=Math.round(.35*rate),cross=Math.min(Math.round(sr*.25),Math.floor(n/4)),period=Math.max(1,n-cross);
+  const channels=Array.from({length:music.numberOfChannels},(_,i)=>music.getChannelData(i)),sr=music.sampleRate,n=music.length,D=n/sr;
   const volume=Math.max(0,Math.min(35,Number($('musicVolume').value)||0))/100;
-  function sample(at){const j=Math.floor(at),f=at-j,k=Math.min(n-1,j+1);let sum=0;for(const ch of channels)sum+=(ch[j]||0)*(1-f)+(ch[k]||0)*f;return sum/channels.length}
-  let ei=0,gain=volume*.55;
-  for(let i=0;i<length;i++){const t=i/rate;while(ei<tl.events.length-1&&t>=tl.events[ei].end)ei++;const e=tl.events[ei],silent=(e.type==='question'&&t>=e.start+e.read)||(e.type==='answer'&&e.read!=null&&t>=e.start+e.read);const target=volume*(silent?1:.55);gain+=(target-gain)*.0015;
-   const elapsed=t*sr,phase=elapsed<period?elapsed:elapsed%period;let v=sample(phase);if(elapsed>=period&&cross>0&&phase<cross){const a=phase/cross;v=sample(period+phase)*(1-a)+v*a}
-   data[i]=v*gain*Math.min(1,i/fade,(length-i)/fade);
+  function sample(t){const at=Math.max(0,Math.min(n-1,t*sr)),j=Math.floor(at),f=at-j,k=Math.min(n-1,j+1);let sum=0;for(const ch of channels)sum+=(ch[j]||0)*(1-f)+(ch[k]||0)*f;return sum/channels.length}
+  const plan=arrangeMusic(D,tl.total,sample);
+  // Retain the opening and ending, with only a tiny de-click at the edges.
+  const edge=Math.max(1,Math.min(Math.round(.012*rate),Math.floor(length/4)));
+  let ei=0,gain=volume;
+  for(let i=0;i<length;i++){const t=i/rate;while(ei<tl.events.length-1&&t>=tl.events[ei].end)ei++;const e=tl.events[ei],silent=e.type==='intro'||(e.type==='question'&&t>=e.start+e.read)||(e.type==='answer'&&e.read!=null&&t>=e.start+e.read);const target=volume*(silent?1:.55);gain+=(target-gain)*.0015;
+   data[i]=arrangedSample(plan,t,sample)*gain*Math.min(1,i/edge,(length-1-i)/edge);
   }
  }
  if(sfx){for(const e of tl.events){
